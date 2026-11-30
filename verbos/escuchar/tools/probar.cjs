@@ -1,5 +1,5 @@
-// Prueba del reproductor: node probar.cjs [url]  (usa el playwright de bienvenida + Chrome del sistema)
-const { chromium } = require("/Users/aelidrisi/Proyectos Adil/bienvenida/node_modules/playwright");
+// Prueba del reproductor: PLAYWRIGHT=/ruta/a/node_modules/playwright node probar.cjs [url]  (Chrome del sistema)
+const { chromium } = require(process.env.PLAYWRIGHT || "playwright");
 const URL = process.argv[2] || "http://localhost:8765/verbos/escuchar/";
 (async () => {
   const b = await chromium.launch({ channel: "chrome", args: ["--autoplay-policy=no-user-gesture-required"] });

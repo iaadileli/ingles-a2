@@ -163,7 +163,7 @@ def main():
     g = Guion()
     g.capitulo("Cómo funciona")
     g.tarjeta(tipo="titulo", tit="Verbos irregulares para pasear", sub="Cómo funciona")
-    g.es("Hola, Adil. Esto no es una lista para escuchar: es un entrenamiento. "
+    g.es("Esto no es una lista para escuchar: es un entrenamiento. "
          "Te voy a preguntar en español. Cuando oigas este sonido"); g.sil(0.3); g.tono(); g.sil(0.6)
     g.revela(); g.es("es tu turno: di la respuesta en voz alta, o en voz baja si hay gente. Luego te digo la buena. "
          "Lo importante es intentarlo antes de oírla, aunque falles: así es como se queda en la memoria. "

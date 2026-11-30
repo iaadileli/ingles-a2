@@ -1,48 +1,48 @@
 {
-"duracion": 8333.9,
+"duracion": 8332.0,
 "capitulos": [
 {
 "t": 0.0,
 "titulo": "Cómo funciona"
 },
 {
-"t": 35.93,
+"t": 34.07,
 "titulo": "1. Las que no cambian"
 },
 {
-"t": 853.88,
+"t": 852.02,
 "titulo": "2. Vocal corta y T"
 },
 {
-"t": 1848.17,
+"t": 1846.3,
 "titulo": "3. End, ent, y las de dos formas"
 },
 {
-"t": 2675.35,
+"t": 2673.48,
 "titulo": "4. Ought, aught y aid"
 },
 {
-"t": 3653.89,
+"t": 3652.02,
 "titulo": "5. Cambia la vocal"
 },
 {
-"t": 4703.8,
+"t": 4701.93,
 "titulo": "6. I, a, u"
 },
 {
-"t": 5504.34,
+"t": 5502.47,
 "titulo": "7. Ew, own y ore, orn"
 },
 {
-"t": 6307.27,
+"t": 6305.41,
 "titulo": "8. O en el pasado, en en el participio"
 },
 {
-"t": 7337.88,
+"t": 7336.01,
 "titulo": "9. Más en, y los raros"
 },
 {
-"t": 8323.56,
+"t": 8321.7,
 "titulo": "Final"
 }
 ],
@@ -52,22 +52,22 @@
 "tipo": "titulo",
 "tit": "Verbos irregulares para pasear",
 "sub": "Cómo funciona",
-"r": 11.1
+"r": 9.24
 },
 {
-"t": 35.93,
+"t": 34.07,
 "tipo": "titulo",
 "tit": "Sesión 1 de 9",
 "sub": "Las que no cambian"
 },
 {
-"t": 38.83,
+"t": 36.96,
 "tipo": "truco",
 "tit": "Las que no cambian",
 "txt": "Primera familia: los verbos que no cambian nada. Infinitivo, pasado y participio son la misma palabra: cut, cut, cut. Son los más fáciles: solo tienes que reconocerlos."
 },
 {
-"t": 51.93,
+"t": 50.06,
 "tipo": "nuevo",
 "es": "cortar",
 "en": "cut · cut · cut",
@@ -76,7 +76,7 @@
 "nota": ""
 },
 {
-"t": 64.69,
+"t": 62.82,
 "tipo": "nuevo",
 "es": "poner",
 "en": "put · put · put",
@@ -85,14 +85,14 @@
 "nota": ""
 },
 {
-"t": 77.95,
+"t": 76.08,
 "tipo": "pregunta",
 "q": "Las tres formas de «cortar»",
 "a": "cut · cut · cut",
-"r": 84.81
+"r": 82.94
 },
 {
-"t": 89.12,
+"t": 87.26,
 "tipo": "nuevo",
 "es": "golpear",
 "en": "hit · hit · hit",
@@ -101,14 +101,14 @@
 "nota": ""
 },
 {
-"t": 101.39,
+"t": 99.52,
 "tipo": "pregunta",
 "q": "Las tres formas de «poner»",
 "a": "put · put · put",
-"r": 108.18
+"r": 106.32
 },
 {
-"t": 112.65,
+"t": 110.79,
 "tipo": "nuevo",
 "es": "doler / herir",
 "en": "hurt · hurt · hurt",
@@ -117,21 +117,21 @@
 "nota": ""
 },
 {
-"t": 126.57,
+"t": 124.7,
 "tipo": "pregunta",
 "q": "Participio de «cortar»",
 "a": "cut",
-"r": 131.83
+"r": 129.97
 },
 {
-"t": 133.88,
+"t": 132.01,
 "tipo": "pregunta",
 "q": "Las tres formas de «golpear»",
 "a": "hit · hit · hit",
-"r": 140.84
+"r": 138.97
 },
 {
-"t": 145.09,
+"t": 143.22,
 "tipo": "nuevo",
 "es": "permitir / dejar",
 "en": "let · let · let",
@@ -140,21 +140,21 @@
 "nota": ""
 },
 {
-"t": 159.88,
+"t": 158.01,
 "tipo": "pregunta",
 "q": "Pasado de «poner»",
 "a": "put",
-"r": 164.83
+"r": 162.96
 },
 {
-"t": 166.82,
+"t": 164.96,
 "tipo": "pregunta",
 "q": "Las tres formas de «doler / herir»",
 "a": "hurt · hurt · hurt",
-"r": 174.2
+"r": 172.33
 },
 {
-"t": 178.82,
+"t": 176.95,
 "tipo": "nuevo",
 "es": "cerrar",
 "en": "shut · shut · shut",
@@ -163,21 +163,21 @@
 "nota": ""
 },
 {
-"t": 191.55,
+"t": 189.68,
 "tipo": "pregunta",
 "q": "Participio de «golpear»",
 "a": "hit",
-"r": 196.84
+"r": 194.97
 },
 {
-"t": 198.8,
+"t": 196.94,
 "tipo": "pregunta",
 "q": "Las tres formas de «permitir / dejar»",
 "a": "let · let · let",
-"r": 206.32
+"r": 204.45
 },
 {
-"t": 210.9,
+"t": 209.03,
 "tipo": "nuevo",
 "es": "costar",
 "en": "cost · cost · cost",
@@ -186,28 +186,28 @@
 "nota": ""
 },
 {
-"t": 225.26,
+"t": 223.4,
 "tipo": "frase",
 "q": "Ayer me corté el dedo.",
 "a": "I cut my finger yesterday.",
-"r": 233.88
+"r": 232.02
 },
 {
-"t": 238.29,
+"t": 236.43,
 "tipo": "pregunta",
 "q": "Pasado de «doler / herir»",
 "a": "hurt",
-"r": 243.92
+"r": 242.06
 },
 {
-"t": 246.02,
+"t": 244.15,
 "tipo": "pregunta",
 "q": "Las tres formas de «cerrar»",
 "a": "shut · shut · shut",
-"r": 252.87
+"r": 251.01
 },
 {
-"t": 257.36,
+"t": 255.49,
 "tipo": "nuevo",
 "es": "apostar",
 "en": "bet · bet · bet",
@@ -216,28 +216,28 @@
 "nota": ""
 },
 {
-"t": 270.82,
+"t": 268.95,
 "tipo": "frase",
 "q": "Ayer puse las llaves en la mesa.",
 "a": "Yesterday I put the keys on the table.",
-"r": 279.88
+"r": 278.01
 },
 {
-"t": 284.65,
+"t": 282.78,
 "tipo": "pregunta",
 "q": "Participio de «permitir / dejar»",
 "a": "let",
-"r": 290.53
+"r": 288.67
 },
 {
-"t": 292.58,
+"t": 290.71,
 "tipo": "pregunta",
 "q": "Las tres formas de «costar»",
 "a": "cost · cost · cost",
-"r": 299.48
+"r": 297.61
 },
 {
-"t": 304.14,
+"t": 302.28,
 "tipo": "nuevo",
 "es": "dejar / abandonar",
 "en": "quit · quit · quit",
@@ -246,28 +246,28 @@
 "nota": ""
 },
 {
-"t": 317.99,
+"t": 316.13,
 "tipo": "frase",
 "q": "La pelota golpeó la ventana.",
 "a": "The ball hit the window.",
-"r": 326.99
+"r": 325.13
 },
 {
-"t": 331.1,
+"t": 329.23,
 "tipo": "pregunta",
 "q": "Pasado de «cerrar»",
 "a": "shut",
-"r": 336.14
+"r": 334.27
 },
 {
-"t": 338.22,
+"t": 336.35,
 "tipo": "pregunta",
 "q": "Las tres formas de «apostar»",
 "a": "bet · bet · bet",
-"r": 345.12
+"r": 343.26
 },
 {
-"t": 349.28,
+"t": 347.41,
 "tipo": "nuevo",
 "es": "extender / untar",
 "en": "spread · spread · spread",
@@ -276,28 +276,28 @@
 "nota": ""
 },
 {
-"t": 363.41,
+"t": 361.55,
 "tipo": "frase",
 "q": "Me hice daño en la espalda la semana pasada.",
 "a": "I hurt my back last week.",
-"r": 372.9
+"r": 371.04
 },
 {
-"t": 377.3,
+"t": 375.43,
 "tipo": "pregunta",
 "q": "Participio de «costar»",
 "a": "cost",
-"r": 382.61
+"r": 380.74
 },
 {
-"t": 384.74,
+"t": 382.87,
 "tipo": "pregunta",
 "q": "Las tres formas de «dejar / abandonar»",
 "a": "quit · quit · quit",
-"r": 392.4
+"r": 390.53
 },
 {
-"t": 396.91,
+"t": 395.04,
 "tipo": "nuevo",
 "es": "leer",
 "en": "read · read · read",
@@ -306,267 +306,267 @@
 "nota": "Ojo con read: se escribe igual en las tres formas, pero el pasado y el participio suenan como red, el color rojo."
 },
 {
-"t": 417.51,
+"t": 415.65,
 "tipo": "frase",
 "q": "Mis padres me dejaron ir a la fiesta el sábado pasado.",
 "a": "My parents let me go to the party last Saturday.",
-"r": 427.6
+"r": 425.74
 },
 {
-"t": 432.89,
+"t": 431.03,
 "tipo": "pregunta",
 "q": "Pasado de «apostar»",
 "a": "bet",
-"r": 438.01
+"r": 436.15
 },
 {
-"t": 440.03,
+"t": 438.16,
 "tipo": "pregunta",
 "q": "Las tres formas de «extender / untar»",
 "a": "spread · spread · spread",
-"r": 447.66
+"r": 445.8
 },
 {
-"t": 452.3,
+"t": 450.43,
 "tipo": "aviso",
 "tit": "Seguimos repasando"
 },
 {
-"t": 453.78,
+"t": 451.91,
 "tipo": "frase",
 "q": "Cerró la puerta y se fue.",
 "a": "He shut the door and left.",
-"r": 462.52
+"r": 460.65
 },
 {
-"t": 466.74,
+"t": 464.88,
 "tipo": "pregunta",
 "q": "Participio de «dejar / abandonar»",
 "a": "quit",
-"r": 472.78
+"r": 470.92
 },
 {
-"t": 474.83,
+"t": 472.96,
 "tipo": "pregunta",
 "q": "Las tres formas de «leer»",
 "a": "read · read · read",
-"r": 481.66
+"r": 479.79
 },
 {
-"t": 486.13,
+"t": 484.27,
 "tipo": "frase",
 "q": "Las entradas costaron cincuenta euros el año pasado.",
 "a": "The tickets cost fifty euros last year.",
-"r": 496.32
+"r": 494.46
 },
 {
-"t": 501.49,
+"t": 499.63,
 "tipo": "pregunta",
 "q": "Pasado de «extender / untar»",
 "a": "spread",
-"r": 507.32
+"r": 505.45
 },
 {
-"t": 509.5,
+"t": 507.63,
 "tipo": "frase",
 "q": "Anoche aposté diez euros en el partido.",
 "a": "Last night I bet ten euros on the match.",
-"r": 518.94
+"r": 517.08
 },
 {
-"t": 524.14,
+"t": 522.27,
 "tipo": "pregunta",
 "q": "Participio de «leer»",
 "a": "read",
-"r": 529.32
+"r": 527.45
 },
 {
-"t": 531.4,
+"t": 529.53,
 "tipo": "frase",
 "q": "Renunció a su trabajo en mayo.",
 "a": "She quit her job in May.",
-"r": 540.45
+"r": 538.59
 },
 {
-"t": 544.64,
+"t": 542.77,
 "tipo": "frase",
 "q": "Untó mantequilla en la tostada.",
 "a": "She spread butter on the toast.",
-"r": 553.59
+"r": 551.72
 },
 {
-"t": 557.96,
+"t": 556.1,
 "tipo": "frase",
 "q": "El mes pasado leí un buen libro.",
 "a": "I read a good book last month.",
-"r": 567.02
+"r": 565.15
 },
 {
-"t": 571.33,
+"t": 569.46,
 "tipo": "aviso",
 "tit": "Ahora, con «have»"
 },
 {
-"t": 574.97,
+"t": 573.11,
 "tipo": "frase",
 "q": "¿Dónde has puesto mi móvil?",
 "a": "Where have you put my phone?",
-"r": 584.11
+"r": 582.24
 },
 {
-"t": 588.27,
+"t": 586.4,
 "tipo": "frase",
 "q": "¿Has cerrado las ventanas?",
 "a": "Have you shut the windows?",
-"r": 597.45
+"r": 595.58
 },
 {
-"t": 601.51,
+"t": 599.65,
 "tipo": "frase",
 "q": "He dejado de fumar.",
 "a": "I've quit smoking.",
-"r": 610.32
+"r": 608.45
 },
 {
-"t": 614.17,
+"t": 612.3,
 "tipo": "frase",
 "q": "¿Has leído este libro?",
 "a": "Have you read this book?",
-"r": 623.18
+"r": 621.31
 },
 {
-"t": 626.96,
+"t": 625.09,
 "tipo": "frase",
 "q": "Nunca he apostado a los caballos.",
 "a": "I've never bet on horses.",
-"r": 636.62
+"r": 634.76
 },
 {
-"t": 640.86,
+"t": 639.0,
 "tipo": "frase",
 "q": "Nunca me han dejado conducir su coche.",
 "a": "They have never let me drive their car.",
-"r": 650.73
+"r": 648.86
 },
 {
-"t": 655.45,
+"t": 653.58,
 "tipo": "frase",
 "q": "La noticia se ha extendido muy rápido.",
 "a": "The news has spread very fast.",
-"r": 665.58
+"r": 663.72
 },
 {
-"t": 670.21,
+"t": 668.35,
 "tipo": "frase",
 "q": "¿Te has hecho daño?",
 "a": "Have you hurt yourself?",
-"r": 678.86
+"r": 676.99
 },
 {
-"t": 682.8,
+"t": 680.93,
 "tipo": "frase",
 "q": "Alguien ha golpeado mi coche.",
 "a": "Someone has hit my car.",
-"r": 692.2
+"r": 690.33
 },
 {
-"t": 696.46,
+"t": 694.59,
 "tipo": "frase",
 "q": "Este error nos ha costado mucho dinero.",
 "a": "This mistake has cost us a lot of money.",
-"r": 706.37
+"r": 704.5
 },
 {
-"t": 711.3,
+"t": 709.44,
 "tipo": "frase",
 "q": "¿Has cortado el pan?",
 "a": "Have you cut the bread?",
-"r": 720.12
+"r": 718.26
 },
 {
-"t": 723.91,
+"t": 722.04,
 "tipo": "aviso",
 "tit": "Ronda rápida: ¿qué verbo es?"
 },
 {
-"t": 728.91,
+"t": 727.05,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «hurt»?",
 "a": "hurt · doler / herir",
-"r": 734.33
+"r": 732.46
 },
 {
-"t": 737.76,
+"t": 735.89,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «cut»?",
 "a": "cut · cortar",
-"r": 743.12
+"r": 741.26
 },
 {
-"t": 745.85,
+"t": 743.98,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «put»?",
 "a": "put · poner",
-"r": 751.16
+"r": 749.29
 },
 {
-"t": 753.76,
+"t": 751.89,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «quit»?",
 "a": "quit · dejar / abandonar",
-"r": 759.12
+"r": 757.25
 },
 {
-"t": 762.84,
+"t": 760.98,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «hit»?",
 "a": "hit · golpear",
-"r": 768.12
+"r": 766.26
 },
 {
-"t": 770.87,
+"t": 769.01,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «spread»?",
 "a": "spread · extender / untar",
-"r": 776.37
+"r": 774.51
 },
 {
-"t": 780.04,
+"t": 778.18,
 "tipo": "aviso",
 "tit": "Una historia"
 },
 {
-"t": 785.53,
+"t": 783.66,
 "tipo": "historia",
 "q": "Last Saturday was a strange day.",
 "a": "El sábado pasado fue un día raro."
 },
 {
-"t": 792.3,
+"t": 790.43,
 "tipo": "historia",
 "q": "I cut my finger in the kitchen, and it really hurt.",
 "a": "Me corté el dedo en la cocina, y me dolió mucho."
 },
 {
-"t": 800.71,
+"t": 798.84,
 "tipo": "historia",
 "q": "I put a plaster on it and shut the kitchen door.",
 "a": "Me puse una tirita y cerré la puerta de la cocina."
 },
 {
-"t": 808.65,
+"t": 806.78,
 "tipo": "historia",
 "q": "Then I read the news: the new phone cost a thousand euros!",
 "a": "Luego leí las noticias: ¡el móvil nuevo costaba mil euros!"
 },
 {
-"t": 818.37,
+"t": 816.5,
 "tipo": "historia",
 "q": "Finally I put my phone down and went to bed.",
 "a": "Al final dejé el móvil y me fui a la cama."
 },
 {
-"t": 826.08,
+"t": 824.21,
 "tipo": "historia_entera",
 "lineas": [
 "Last Saturday was a strange day.",
@@ -577,19 +577,19 @@
 ]
 },
 {
-"t": 853.88,
+"t": 852.02,
 "tipo": "titulo",
 "tit": "Sesión 2 de 9",
 "sub": "Vocal corta y T"
 },
 {
-"t": 856.74,
+"t": 854.87,
 "tipo": "truco",
 "tit": "Vocal corta y T",
 "txt": "Segunda familia: el pasado y el participio son iguales; la vocal larga se acorta y casi todos acaban en te: feel, felt, felt. keep, kept, kept. sleep, slept, slept. Dos de ellos acaban en de: feed, fed y lead, led."
 },
 {
-"t": 874.6,
+"t": 872.73,
 "tipo": "nuevo",
 "es": "sentir",
 "en": "feel · felt · felt",
@@ -598,7 +598,7 @@
 "nota": ""
 },
 {
-"t": 887.9,
+"t": 886.03,
 "tipo": "nuevo",
 "es": "mantener / guardar",
 "en": "keep · kept · kept",
@@ -607,14 +607,14 @@
 "nota": ""
 },
 {
-"t": 901.92,
+"t": 900.05,
 "tipo": "pregunta",
 "q": "Las tres formas de «sentir»",
 "a": "feel · felt · felt",
-"r": 908.77
+"r": 906.9
 },
 {
-"t": 913.26,
+"t": 911.39,
 "tipo": "nuevo",
 "es": "dormir",
 "en": "sleep · slept · slept",
@@ -623,14 +623,14 @@
 "nota": ""
 },
 {
-"t": 927.2,
+"t": 925.33,
 "tipo": "pregunta",
 "q": "Las tres formas de «mantener / guardar»",
 "a": "keep · kept · kept",
-"r": 934.8
+"r": 932.93
 },
 {
-"t": 939.44,
+"t": 937.57,
 "tipo": "nuevo",
 "es": "barrer",
 "en": "sweep · swept · swept",
@@ -639,21 +639,21 @@
 "nota": ""
 },
 {
-"t": 952.81,
+"t": 950.94,
 "tipo": "pregunta",
 "q": "Participio de «sentir»",
 "a": "felt",
-"r": 958.08
+"r": 956.21
 },
 {
-"t": 960.2,
+"t": 958.34,
 "tipo": "pregunta",
 "q": "Las tres formas de «dormir»",
 "a": "sleep · slept · slept",
-"r": 967.1
+"r": 965.23
 },
 {
-"t": 971.92,
+"t": 970.06,
 "tipo": "nuevo",
 "es": "conocer / quedar (con alguien)",
 "en": "meet · met · met",
@@ -662,21 +662,21 @@
 "nota": ""
 },
 {
-"t": 985.99,
+"t": 984.13,
 "tipo": "pregunta",
 "q": "Pasado de «mantener / guardar»",
 "a": "kept",
-"r": 991.77
+"r": 989.9
 },
 {
-"t": 993.88,
+"t": 992.02,
 "tipo": "pregunta",
 "q": "Las tres formas de «barrer»",
 "a": "sweep · swept · swept",
-"r": 1000.69
+"r": 998.82
 },
 {
-"t": 1005.42,
+"t": 1003.56,
 "tipo": "nuevo",
 "es": "alimentar / dar de comer",
 "en": "feed · fed · fed",
@@ -685,21 +685,21 @@
 "nota": ""
 },
 {
-"t": 1019.13,
+"t": 1017.26,
 "tipo": "pregunta",
 "q": "Participio de «dormir»",
 "a": "slept",
-"r": 1024.38
+"r": 1022.52
 },
 {
-"t": 1026.6,
+"t": 1024.73,
 "tipo": "pregunta",
 "q": "Las tres formas de «conocer / quedar (con alguien)»",
 "a": "meet · met · met",
-"r": 1034.08
+"r": 1032.21
 },
 {
-"t": 1038.81,
+"t": 1036.94,
 "tipo": "nuevo",
 "es": "liderar / guiar",
 "en": "lead · led · led",
@@ -708,28 +708,28 @@
 "nota": ""
 },
 {
-"t": 1052.84,
+"t": 1050.97,
 "tipo": "frase",
 "q": "Me sentí muy cansado después del trabajo.",
 "a": "I felt very tired after work.",
-"r": 1062.46
+"r": 1060.59
 },
 {
-"t": 1067.07,
+"t": 1065.2,
 "tipo": "pregunta",
 "q": "Pasado de «barrer»",
 "a": "swept",
-"r": 1072.03
+"r": 1070.16
 },
 {
-"t": 1074.2,
+"t": 1072.33,
 "tipo": "pregunta",
 "q": "Las tres formas de «alimentar / dar de comer»",
 "a": "feed · fed · fed",
-"r": 1082.17
+"r": 1080.3
 },
 {
-"t": 1086.59,
+"t": 1084.72,
 "tipo": "nuevo",
 "es": "significar",
 "en": "mean · meant · meant",
@@ -738,28 +738,28 @@
 "nota": ""
 },
 {
-"t": 1099.83,
+"t": 1097.97,
 "tipo": "frase",
 "q": "Guardó todas mis cartas.",
 "a": "He kept all my letters.",
-"r": 1108.68
+"r": 1106.81
 },
 {
-"t": 1112.91,
+"t": 1111.04,
 "tipo": "pregunta",
 "q": "Participio de «conocer / quedar (con alguien)»",
 "a": "met",
-"r": 1118.69
+"r": 1116.82
 },
 {
-"t": 1120.77,
+"t": 1118.9,
 "tipo": "pregunta",
 "q": "Las tres formas de «liderar / guiar»",
 "a": "lead · led · led",
-"r": 1128.45
+"r": 1126.58
 },
 {
-"t": 1132.96,
+"t": 1131.09,
 "tipo": "nuevo",
 "es": "tratar / ocuparse de / repartir",
 "en": "deal · dealt · dealt",
@@ -768,28 +768,28 @@
 "nota": ""
 },
 {
-"t": 1148.06,
+"t": 1146.19,
 "tipo": "frase",
 "q": "Anoche dormí ocho horas.",
 "a": "I slept eight hours last night.",
-"r": 1156.87
+"r": 1155.0
 },
 {
-"t": 1161.54,
+"t": 1159.67,
 "tipo": "pregunta",
 "q": "Pasado de «alimentar / dar de comer»",
 "a": "fed",
-"r": 1167.72
+"r": 1165.85
 },
 {
-"t": 1169.79,
+"t": 1167.92,
 "tipo": "pregunta",
 "q": "Las tres formas de «significar»",
 "a": "mean · meant · meant",
-"r": 1176.83
+"r": 1174.97
 },
 {
-"t": 1181.45,
+"t": 1179.58,
 "tipo": "nuevo",
 "es": "soñar",
 "en": "dream · dreamt / dreamed · dreamt / dreamed",
@@ -798,28 +798,28 @@
 "nota": "Las dos formas valen: dreamt y dreamed."
 },
 {
-"t": 1203.26,
+"t": 1201.39,
 "tipo": "frase",
 "q": "Barrió el suelo de la cocina.",
 "a": "She swept the kitchen floor.",
-"r": 1212.11
+"r": 1210.24
 },
 {
-"t": 1216.44,
+"t": 1214.57,
 "tipo": "pregunta",
 "q": "Participio de «liderar / guiar»",
 "a": "led",
-"r": 1222.46
+"r": 1220.6
 },
 {
-"t": 1224.48,
+"t": 1222.62,
 "tipo": "pregunta",
 "q": "Las tres formas de «tratar / ocuparse de / repartir»",
 "a": "deal · dealt · dealt",
-"r": 1233.06
+"r": 1231.19
 },
 {
-"t": 1237.8,
+"t": 1235.93,
 "tipo": "nuevo",
 "es": "dejar / marcharse",
 "en": "leave · left · left",
@@ -828,28 +828,28 @@
 "nota": ""
 },
 {
-"t": 1252.19,
+"t": 1250.33,
 "tipo": "frase",
 "q": "Conocí a mi mejor amigo en el colegio.",
 "a": "I met my best friend at school.",
-"r": 1261.52
+"r": 1259.66
 },
 {
-"t": 1266.07,
+"t": 1264.21,
 "tipo": "pregunta",
 "q": "Pasado de «significar»",
 "a": "meant",
-"r": 1271.31
+"r": 1269.45
 },
 {
-"t": 1273.44,
+"t": 1271.57,
 "tipo": "pregunta",
 "q": "Las tres formas de «soñar»",
 "a": "dream · dreamt / dreamed · dreamt / dreamed",
-"r": 1280.32
+"r": 1278.45
 },
 {
-"t": 1286.99,
+"t": 1285.12,
 "tipo": "nuevo",
 "es": "perder",
 "en": "lose · lost · lost",
@@ -858,335 +858,335 @@
 "nota": ""
 },
 {
-"t": 1300.87,
+"t": 1299.01,
 "tipo": "frase",
 "q": "Dio de comer al gato esta mañana.",
 "a": "She fed the cat this morning.",
-"r": 1310.02
+"r": 1308.15
 },
 {
-"t": 1314.3,
+"t": 1312.43,
 "tipo": "pregunta",
 "q": "Participio de «tratar / ocuparse de / repartir»",
 "a": "dealt",
-"r": 1321.18
+"r": 1319.32
 },
 {
-"t": 1323.28,
+"t": 1321.42,
 "tipo": "pregunta",
 "q": "Las tres formas de «dejar / marcharse»",
 "a": "leave · left · left",
-"r": 1330.97
+"r": 1329.11
 },
 {
-"t": 1335.7,
+"t": 1333.83,
 "tipo": "aviso",
 "tit": "Seguimos repasando"
 },
 {
-"t": 1337.18,
+"t": 1335.31,
 "tipo": "frase",
 "q": "Lideró el equipo durante cinco años.",
 "a": "She led the team for five years.",
-"r": 1346.62
+"r": 1344.75
 },
 {
-"t": 1351.31,
+"t": 1349.44,
 "tipo": "pregunta",
 "q": "Pasado de «soñar»",
 "a": "dreamt / dreamed",
-"r": 1356.33
+"r": 1354.46
 },
 {
-"t": 1359.44,
+"t": 1357.58,
 "tipo": "pregunta",
 "q": "Las tres formas de «perder»",
 "a": "lose · lost · lost",
-"r": 1366.25
+"r": 1364.39
 },
 {
-"t": 1371.14,
+"t": 1369.27,
 "tipo": "frase",
 "q": "Lo que dijo significó mucho para mí.",
 "a": "What she said meant a lot to me.",
-"r": 1380.28
+"r": 1378.42
 },
 {
-"t": 1384.66,
+"t": 1382.8,
 "tipo": "pregunta",
 "q": "Participio de «dejar / marcharse»",
 "a": "left",
-"r": 1390.63
+"r": 1388.77
 },
 {
-"t": 1392.76,
+"t": 1390.9,
 "tipo": "frase",
 "q": "El encargado se ocupó del problema.",
 "a": "The manager dealt with the problem.",
-"r": 1401.92
+"r": 1400.06
 },
 {
-"t": 1406.19,
+"t": 1404.32,
 "tipo": "pregunta",
 "q": "Pasado de «perder»",
 "a": "lost",
-"r": 1411.19
+"r": 1409.33
 },
 {
-"t": 1413.36,
+"t": 1411.49,
 "tipo": "frase",
 "q": "Anoche soñé contigo.",
 "a": "I dreamt about you last night.",
-"r": 1421.91
+"r": 1420.05
 },
 {
-"t": 1426.33,
+"t": 1424.47,
 "tipo": "frase",
 "q": "Dejamos el hotel a las nueve.",
 "a": "We left the hotel at nine.",
-"r": 1435.22
+"r": 1433.35
 },
 {
-"t": 1439.58,
+"t": 1437.72,
 "tipo": "frase",
 "q": "Perdí la cartera en el autobús.",
 "a": "I lost my wallet on the bus.",
-"r": 1448.54
+"r": 1446.68
 },
 {
-"t": 1453.02,
+"t": 1451.15,
 "tipo": "aviso",
 "tit": "Ahora, con «have»"
 },
 {
-"t": 1456.67,
+"t": 1454.8,
 "tipo": "frase",
 "q": "Tu ayuda ha significado mucho para nosotros.",
 "a": "Your help has meant a lot to us.",
-"r": 1466.99
+"r": 1465.12
 },
 {
-"t": 1471.44,
+"t": 1469.57,
 "tipo": "frase",
 "q": "Nunca me he sentido tan feliz.",
 "a": "I've never felt so happy.",
-"r": 1480.89
+"r": 1479.03
 },
 {
-"t": 1485.18,
+"t": 1483.31,
 "tipo": "frase",
 "q": "He vuelto a perder las llaves.",
 "a": "I've lost my keys again.",
-"r": 1494.54
+"r": 1492.67
 },
 {
-"t": 1498.61,
+"t": 1496.74,
 "tipo": "frase",
 "q": "¿Has dado de comer al perro?",
 "a": "Have you fed the dog?",
-"r": 1507.67
+"r": 1505.8
 },
 {
-"t": 1511.5,
+"t": 1509.64,
 "tipo": "frase",
 "q": "Ya he barrido la terraza.",
 "a": "I've already swept the terrace.",
-"r": 1520.69
+"r": 1518.82
 },
 {
-"t": 1525.05,
+"t": 1523.18,
 "tipo": "frase",
 "q": "Siempre he soñado con visitar Japón.",
 "a": "I've always dreamt of visiting Japan.",
-"r": 1534.85
+"r": 1532.98
 },
 {
-"t": 1539.55,
+"t": 1537.68,
 "tipo": "frase",
 "q": "¿Has dormido bien?",
 "a": "Have you slept well?",
-"r": 1548.22
+"r": 1546.36
 },
 {
-"t": 1551.99,
+"t": 1550.13,
 "tipo": "frase",
 "q": "¿Alguna vez has tratado con clientes enfadados?",
 "a": "Have you ever dealt with angry customers?",
-"r": 1562.35
+"r": 1560.48
 },
 {
-"t": 1566.94,
+"t": 1565.08,
 "tipo": "frase",
 "q": "¿Has conocido a mi hermana?",
 "a": "Have you met my sister?",
-"r": 1576.13
+"r": 1574.27
 },
 {
-"t": 1580.02,
+"t": 1578.15,
 "tipo": "frase",
 "q": "He guardado el recibo.",
 "a": "I've kept the receipt.",
-"r": 1589.01
+"r": 1587.14
 },
 {
-"t": 1592.87,
+"t": 1591.01,
 "tipo": "frase",
 "q": "El tren ya ha salido.",
 "a": "The train has already left.",
-"r": 1601.88
+"r": 1600.01
 },
 {
-"t": 1606.13,
+"t": 1604.27,
 "tipo": "frase",
 "q": "Nuestro guía ha guiado a muchos grupos montaña arriba.",
 "a": "Our guide has led many groups up the mountain.",
-"r": 1616.92
+"r": 1615.05
 },
 {
-"t": 1621.97,
+"t": 1620.11,
 "tipo": "aviso",
 "tit": "Ronda rápida: ¿qué verbo es?"
 },
 {
-"t": 1626.98,
+"t": 1625.11,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «kept»?",
 "a": "keep · mantener / guardar",
-"r": 1632.41
+"r": 1630.54
 },
 {
-"t": 1635.98,
+"t": 1634.11,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «dealt»?",
 "a": "deal · tratar / ocuparse de / repartir",
-"r": 1641.4
+"r": 1639.53
 },
 {
-"t": 1645.88,
+"t": 1644.02,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «left»?",
 "a": "leave · dejar / marcharse",
-"r": 1651.33
+"r": 1649.46
 },
 {
-"t": 1655.05,
+"t": 1653.18,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «met»?",
 "a": "meet · conocer / quedar (con alguien)",
-"r": 1660.44
+"r": 1658.58
 },
 {
-"t": 1663.86,
+"t": 1661.99,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «dreamt / dreamed»?",
 "a": "dream · soñar",
-"r": 1670.29
+"r": 1668.42
 },
 {
-"t": 1673.19,
+"t": 1671.33,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «swept»?",
 "a": "sweep · barrer",
-"r": 1678.68
+"r": 1676.82
 },
 {
-"t": 1681.52,
+"t": 1679.65,
 "tipo": "aviso",
 "tit": "Repaso de sesiones anteriores"
 },
 {
-"t": 1684.24,
+"t": 1682.38,
 "tipo": "pregunta",
 "q": "Las tres formas de «golpear»",
 "a": "hit · hit · hit",
-"r": 1691.2
+"r": 1689.33
 },
 {
-"t": 1695.45,
+"t": 1693.59,
 "tipo": "frase",
 "q": "Untó mantequilla en la tostada.",
 "a": "She spread butter on the toast.",
-"r": 1704.4
+"r": 1702.54
 },
 {
-"t": 1708.78,
+"t": 1706.91,
 "tipo": "pregunta",
 "q": "Participio de «permitir / dejar»",
 "a": "let",
-"r": 1714.66
+"r": 1712.8
 },
 {
-"t": 1716.71,
+"t": 1714.84,
 "tipo": "frase",
 "q": "¿Has cortado el pan?",
 "a": "Have you cut the bread?",
-"r": 1725.53
+"r": 1723.66
 },
 {
-"t": 1729.31,
+"t": 1727.45,
 "tipo": "pregunta",
 "q": "Las tres formas de «costar»",
 "a": "cost · cost · cost",
-"r": 1736.21
+"r": 1734.35
 },
 {
-"t": 1740.88,
+"t": 1739.01,
 "tipo": "frase",
 "q": "Cerró la puerta y se fue.",
 "a": "He shut the door and left.",
-"r": 1749.62
+"r": 1747.75
 },
 {
-"t": 1753.84,
+"t": 1751.98,
 "tipo": "pregunta",
 "q": "Participio de «leer»",
 "a": "read",
-"r": 1759.03
+"r": 1757.16
 },
 {
-"t": 1761.11,
+"t": 1759.24,
 "tipo": "frase",
 "q": "He dejado de fumar.",
 "a": "I've quit smoking.",
-"r": 1769.91
+"r": 1768.04
 },
 {
-"t": 1773.76,
+"t": 1771.89,
 "tipo": "aviso",
 "tit": "Una historia"
 },
 {
-"t": 1779.24,
+"t": 1777.38,
 "tipo": "historia",
 "q": "Last summer we left Madrid early in the morning.",
 "a": "El verano pasado salimos de Madrid temprano por la mañana."
 },
 {
-"t": 1787.78,
+"t": 1785.91,
 "tipo": "historia",
 "q": "I slept in the car, and I dreamt about the sea.",
 "a": "Dormí en el coche y soñé con el mar."
 },
 {
-"t": 1795.29,
+"t": 1793.42,
 "tipo": "historia",
 "q": "At the hotel we met a very friendly couple.",
 "a": "En el hotel conocimos a una pareja muy simpática."
 },
 {
-"t": 1803.39,
+"t": 1801.52,
 "tipo": "historia",
 "q": "I lost my sunglasses on the first day, but I felt great.",
 "a": "Perdí las gafas de sol el primer día, pero me sentí genial."
 },
 {
-"t": 1813.03,
+"t": 1811.16,
 "tipo": "historia",
 "q": "That holiday meant a lot to us.",
 "a": "Esas vacaciones significaron mucho para nosotros."
 },
 {
-"t": 1820.44,
+"t": 1818.58,
 "tipo": "historia_entera",
 "lineas": [
 "Last summer we left Madrid early in the morning.",
@@ -1197,19 +1197,19 @@
 ]
 },
 {
-"t": 1848.17,
+"t": 1846.3,
 "tipo": "titulo",
 "tit": "Sesión 3 de 9",
 "sub": "End, ent, y las de dos formas"
 },
 {
-"t": 1851.99,
+"t": 1850.12,
 "tipo": "truco",
 "tit": "End, ent, y las de dos formas",
 "txt": "Tercera familia, prima de la anterior: los verbos en end cambian la de por te: send, sent, sent. spend, spent, spent. Y unos cuantos que en inglés británico acaban en te, pero también se aceptan regulares: burnt, o burned; learnt, o learned."
 },
 {
-"t": 1869.72,
+"t": 1867.85,
 "tipo": "nuevo",
 "es": "enviar",
 "en": "send · sent · sent",
@@ -1218,7 +1218,7 @@
 "nota": ""
 },
 {
-"t": 1882.34,
+"t": 1880.47,
 "tipo": "nuevo",
 "es": "gastar / pasar (tiempo)",
 "en": "spend · spent · spent",
@@ -1227,14 +1227,14 @@
 "nota": ""
 },
 {
-"t": 1896.31,
+"t": 1894.45,
 "tipo": "pregunta",
 "q": "Las tres formas de «enviar»",
 "a": "send · sent · sent",
-"r": 1903.3
+"r": 1901.43
 },
 {
-"t": 1907.92,
+"t": 1906.05,
 "tipo": "nuevo",
 "es": "prestar",
 "en": "lend · lent · lent",
@@ -1243,14 +1243,14 @@
 "nota": ""
 },
 {
-"t": 1921.21,
+"t": 1919.34,
 "tipo": "pregunta",
 "q": "Las tres formas de «gastar / pasar (tiempo)»",
 "a": "spend · spent · spent",
-"r": 1928.72
+"r": 1926.85
 },
 {
-"t": 1933.43,
+"t": 1931.56,
 "tipo": "nuevo",
 "es": "doblar / torcer",
 "en": "bend · bent · bent",
@@ -1259,21 +1259,21 @@
 "nota": ""
 },
 {
-"t": 1946.77,
+"t": 1944.91,
 "tipo": "pregunta",
 "q": "Participio de «enviar»",
 "a": "sent",
-"r": 1952.07
+"r": 1950.21
 },
 {
-"t": 1954.2,
+"t": 1952.34,
 "tipo": "pregunta",
 "q": "Las tres formas de «prestar»",
 "a": "lend · lent · lent",
-"r": 1961.05
+"r": 1959.18
 },
 {
-"t": 1965.67,
+"t": 1963.8,
 "tipo": "nuevo",
 "es": "construir",
 "en": "build · built · built",
@@ -1282,21 +1282,21 @@
 "nota": ""
 },
 {
-"t": 1978.89,
+"t": 1977.02,
 "tipo": "pregunta",
 "q": "Pasado de «gastar / pasar (tiempo)»",
 "a": "spent",
-"r": 1984.56
+"r": 1982.69
 },
 {
-"t": 1986.72,
+"t": 1984.85,
 "tipo": "pregunta",
 "q": "Las tres formas de «doblar / torcer»",
 "a": "bend · bent · bent",
-"r": 1994.29
+"r": 1992.43
 },
 {
-"t": 1998.83,
+"t": 1996.96,
 "tipo": "nuevo",
 "es": "quemar",
 "en": "burn · burnt / burned · burnt / burned",
@@ -1305,21 +1305,21 @@
 "nota": "Las dos valen: burnt y burned."
 },
 {
-"t": 2019.56,
+"t": 2017.7,
 "tipo": "pregunta",
 "q": "Participio de «prestar»",
 "a": "lent",
-"r": 2024.81
+"r": 2022.95
 },
 {
-"t": 2026.91,
+"t": 2025.05,
 "tipo": "pregunta",
 "q": "Las tres formas de «construir»",
 "a": "build · built · built",
-"r": 2033.94
+"r": 2032.07
 },
 {
-"t": 2038.59,
+"t": 2036.73,
 "tipo": "nuevo",
 "es": "aprender",
 "en": "learn · learnt / learned · learnt / learned",
@@ -1328,28 +1328,28 @@
 "nota": "Las dos valen: learnt y learned."
 },
 {
-"t": 2059.01,
+"t": 2057.14,
 "tipo": "frase",
 "q": "Te mandé un mensaje.",
 "a": "I sent you a message.",
-"r": 2067.57
+"r": 2065.7
 },
 {
-"t": 2071.49,
+"t": 2069.63,
 "tipo": "pregunta",
 "q": "Pasado de «doblar / torcer»",
 "a": "bent",
-"r": 2077.27
+"r": 2075.41
 },
 {
-"t": 2079.32,
+"t": 2077.45,
 "tipo": "pregunta",
 "q": "Las tres formas de «quemar»",
 "a": "burn · burnt / burned · burnt / burned",
-"r": 2086.08
+"r": 2084.22
 },
 {
-"t": 2092.69,
+"t": 2090.82,
 "tipo": "nuevo",
 "es": "deletrear",
 "en": "spell · spelt / spelled · spelt / spelled",
@@ -1358,28 +1358,28 @@
 "nota": "Las dos valen: spelt y spelled."
 },
 {
-"t": 2114.11,
+"t": 2112.24,
 "tipo": "frase",
 "q": "Pasamos una semana en Lisboa.",
 "a": "We spent a week in Lisbon.",
-"r": 2123.15
+"r": 2121.29
 },
 {
-"t": 2127.42,
+"t": 2125.55,
 "tipo": "pregunta",
 "q": "Participio de «construir»",
 "a": "built",
-"r": 2132.84
+"r": 2130.97
 },
 {
-"t": 2134.94,
+"t": 2133.07,
 "tipo": "pregunta",
 "q": "Las tres formas de «aprender»",
 "a": "learn · learnt / learned · learnt / learned",
-"r": 2141.87
+"r": 2140.0
 },
 {
-"t": 2148.14,
+"t": 2146.27,
 "tipo": "nuevo",
 "es": "encender",
 "en": "light · lit / lighted · lit / lighted",
@@ -1388,314 +1388,314 @@
 "nota": "Lo normal es lit."
 },
 {
-"t": 2167.65,
+"t": 2165.78,
 "tipo": "frase",
 "q": "Le presté veinte euros.",
 "a": "I lent him twenty euros.",
-"r": 2176.47
+"r": 2174.6
 },
 {
-"t": 2180.86,
+"t": 2178.99,
 "tipo": "pregunta",
 "q": "Pasado de «quemar»",
 "a": "burnt / burned",
-"r": 2185.79
+"r": 2183.93
 },
 {
-"t": 2188.97,
+"t": 2187.1,
 "tipo": "pregunta",
 "q": "Las tres formas de «deletrear»",
 "a": "spell · spelt / spelled · spelt / spelled",
-"r": 2196.03
+"r": 2194.16
 },
 {
-"t": 2202.57,
+"t": 2200.71,
 "tipo": "aviso",
 "tit": "Seguimos repasando"
 },
 {
-"t": 2204.05,
+"t": 2202.19,
 "tipo": "frase",
 "q": "Dobló la cuchara.",
 "a": "He bent the spoon.",
-"r": 2212.32
+"r": 2210.46
 },
 {
-"t": 2216.12,
+"t": 2214.25,
 "tipo": "pregunta",
 "q": "Participio de «aprender»",
 "a": "learnt / learned",
-"r": 2221.42
+"r": 2219.56
 },
 {
-"t": 2224.46,
+"t": 2222.59,
 "tipo": "pregunta",
 "q": "Las tres formas de «encender»",
 "a": "light · lit / lighted · lit / lighted",
-"r": 2231.54
+"r": 2229.67
 },
 {
-"t": 2237.91,
+"t": 2236.04,
 "tipo": "frase",
 "q": "Construyeron un hospital nuevo.",
 "a": "They built a new hospital.",
-"r": 2246.89
+"r": 2245.02
 },
 {
-"t": 2251.08,
+"t": 2249.21,
 "tipo": "pregunta",
 "q": "Pasado de «deletrear»",
 "a": "spelt / spelled",
-"r": 2256.35
+"r": 2254.49
 },
 {
-"t": 2259.42,
+"t": 2257.55,
 "tipo": "frase",
 "q": "Se me quemó la tostada.",
 "a": "I burnt the toast.",
-"r": 2267.99
+"r": 2266.12
 },
 {
-"t": 2271.85,
+"t": 2269.99,
 "tipo": "pregunta",
 "q": "Participio de «encender»",
 "a": "lit / lighted",
-"r": 2277.25
+"r": 2275.39
 },
 {
-"t": 2280.2,
+"t": 2278.34,
 "tipo": "frase",
 "q": "Aprendí mucho en el colegio.",
 "a": "I learnt a lot at school.",
-"r": 2289.07
+"r": 2287.2
 },
 {
-"t": 2293.25,
+"t": 2291.38,
 "tipo": "frase",
 "q": "Deletreó mal mi nombre.",
 "a": "He spelt my name wrong.",
-"r": 2301.9
+"r": 2300.03
 },
 {
-"t": 2306.16,
+"t": 2304.29,
 "tipo": "frase",
 "q": "Encendimos una hoguera en la playa.",
 "a": "We lit a fire on the beach.",
-"r": 2315.32
+"r": 2313.45
 },
 {
-"t": 2319.58,
+"t": 2317.72,
 "tipo": "aviso",
 "tit": "Ahora, con «have»"
 },
 {
-"t": 2323.23,
+"t": 2321.36,
 "tipo": "frase",
 "q": "¿Lo he deletreado bien?",
 "a": "Have I spelt it correctly?",
-"r": 2332.26
+"r": 2330.39
 },
 {
-"t": 2336.34,
+"t": 2334.48,
 "tipo": "frase",
 "q": "Hoy he aprendido veinte verbos.",
 "a": "I've learnt twenty verbs today.",
-"r": 2345.96
+"r": 2344.09
 },
 {
-"t": 2350.39,
+"t": 2348.52,
 "tipo": "frase",
 "q": "¿Has enviado el correo?",
 "a": "Have you sent the email?",
-"r": 2359.34
+"r": 2357.47
 },
 {
-"t": 2363.3,
+"t": 2361.43,
 "tipo": "frase",
 "q": "He doblado la llave.",
 "a": "I've bent the key.",
-"r": 2372.14
+"r": 2370.27
 },
 {
-"t": 2375.88,
+"t": 2374.01,
 "tipo": "frase",
 "q": "Han construido un puente.",
 "a": "They have built a bridge.",
-"r": 2385.05
+"r": 2383.18
 },
 {
-"t": 2388.96,
+"t": 2387.1,
 "tipo": "frase",
 "q": "Me he quemado la mano.",
 "a": "I've burnt my hand.",
-"r": 2397.95
+"r": 2396.08
 },
 {
-"t": 2402.04,
+"t": 2400.17,
 "tipo": "frase",
 "q": "¿Has encendido las velas?",
 "a": "Have you lit the candles?",
-"r": 2411.31
+"r": 2409.44
 },
 {
-"t": 2415.31,
+"t": 2413.44,
 "tipo": "frase",
 "q": "Me he gastado todo el dinero.",
 "a": "I've spent all my money.",
-"r": 2424.72
+"r": 2422.85
 },
 {
-"t": 2428.79,
+"t": 2426.92,
 "tipo": "frase",
 "q": "¿Le has prestado tu coche a alguien?",
 "a": "Have you lent your car to anyone?",
-"r": 2438.39
+"r": 2436.52
 },
 {
-"t": 2442.66,
+"t": 2440.8,
 "tipo": "aviso",
 "tit": "Ronda rápida: ¿qué verbo es?"
 },
 {
-"t": 2447.67,
+"t": 2445.8,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «learnt / learned»?",
 "a": "learn · aprender",
-"r": 2454.02
+"r": 2452.15
 },
 {
-"t": 2456.93,
+"t": 2455.06,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «built»?",
 "a": "build · construir",
-"r": 2462.35
+"r": 2460.48
 },
 {
-"t": 2465.28,
+"t": 2463.42,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «lit / lighted»?",
 "a": "light · encender",
-"r": 2471.55
+"r": 2469.68
 },
 {
-"t": 2474.57,
+"t": 2472.7,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «bent»?",
 "a": "bend · doblar / torcer",
-"r": 2479.93
+"r": 2478.06
 },
 {
-"t": 2483.47,
+"t": 2481.6,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «spelt / spelled»?",
 "a": "spell · deletrear",
-"r": 2489.85
+"r": 2487.98
 },
 {
-"t": 2492.89,
+"t": 2491.03,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «burnt / burned»?",
 "a": "burn · quemar",
-"r": 2499.39
+"r": 2497.52
 },
 {
-"t": 2502.06,
+"t": 2500.2,
 "tipo": "aviso",
 "tit": "Repaso de sesiones anteriores"
 },
 {
-"t": 2504.79,
+"t": 2502.92,
 "tipo": "pregunta",
 "q": "Las tres formas de «alimentar / dar de comer»",
 "a": "feed · fed · fed",
-"r": 2512.76
+"r": 2510.89
 },
 {
-"t": 2517.18,
+"t": 2515.31,
 "tipo": "frase",
 "q": "Perdí la cartera en el autobús.",
 "a": "I lost my wallet on the bus.",
-"r": 2526.14
+"r": 2524.27
 },
 {
-"t": 2530.62,
+"t": 2528.75,
 "tipo": "pregunta",
 "q": "Participio de «cortar»",
 "a": "cut",
-"r": 2535.88
+"r": 2534.01
 },
 {
-"t": 2537.93,
+"t": 2536.06,
 "tipo": "frase",
 "q": "Tu ayuda ha significado mucho para nosotros.",
 "a": "Your help has meant a lot to us.",
-"r": 2548.25
+"r": 2546.38
 },
 {
-"t": 2552.7,
+"t": 2550.84,
 "tipo": "pregunta",
 "q": "Las tres formas de «apostar»",
 "a": "bet · bet · bet",
-"r": 2559.6
+"r": 2557.74
 },
 {
-"t": 2563.76,
+"t": 2561.89,
 "tipo": "frase",
 "q": "Mis padres me dejaron ir a la fiesta el sábado pasado.",
 "a": "My parents let me go to the party last Saturday.",
-"r": 2573.85
+"r": 2571.98
 },
 {
-"t": 2579.14,
+"t": 2577.27,
 "tipo": "pregunta",
 "q": "Participio de «poner»",
 "a": "put",
-"r": 2584.27
+"r": 2582.4
 },
 {
-"t": 2586.26,
+"t": 2584.39,
 "tipo": "frase",
 "q": "¿Te has hecho daño?",
 "a": "Have you hurt yourself?",
-"r": 2594.91
+"r": 2593.04
 },
 {
-"t": 2598.85,
+"t": 2596.98,
 "tipo": "aviso",
 "tit": "Una historia"
 },
 {
-"t": 2604.33,
+"t": 2602.46,
 "tipo": "historia",
 "q": "Last month I spent a weekend in Lisbon.",
 "a": "El mes pasado pasé un fin de semana en Lisboa."
 },
 {
-"t": 2612.1,
+"t": 2610.24,
 "tipo": "historia",
 "q": "A friend lent me his flat near the river.",
 "a": "Un amigo me prestó su piso cerca del río."
 },
 {
-"t": 2619.44,
+"t": 2617.58,
 "tipo": "historia",
 "q": "I learnt some Portuguese words and sent photos to my family.",
 "a": "Aprendí algunas palabras en portugués y mandé fotos a mi familia."
 },
 {
-"t": 2629.28,
+"t": 2627.41,
 "tipo": "historia",
 "q": "On the last night we lit candles and had dinner outside.",
 "a": "La última noche encendimos velas y cenamos fuera."
 },
 {
-"t": 2637.93,
+"t": 2636.06,
 "tipo": "historia",
 "q": "I burnt the fish, but it was a perfect weekend.",
 "a": "Se me quemó el pescado, pero fue un fin de semana perfecto."
 },
 {
-"t": 2646.88,
+"t": 2645.01,
 "tipo": "historia_entera",
 "lineas": [
 "Last month I spent a weekend in Lisbon.",
@@ -1706,19 +1706,19 @@
 ]
 },
 {
-"t": 2675.35,
+"t": 2673.48,
 "tipo": "titulo",
 "tit": "Sesión 4 de 9",
 "sub": "Ought, aught y aid"
 },
 {
-"t": 2678.71,
+"t": 2676.85,
 "tipo": "truco",
 "tit": "Ought, aught y aid",
 "txt": "Cuarta familia: pasado y participio iguales, con sonidos muy marcados. Seis verbos acaban igual: bought, brought, fought, thought, caught, taught. Se escriben distinto, con ought o con aught, pero suenan igual. Y otros seis acaban en de: said, paid, laid, made, had, heard."
 },
 {
-"t": 2700.96,
+"t": 2699.09,
 "tipo": "nuevo",
 "es": "comprar",
 "en": "buy · bought · bought",
@@ -1727,7 +1727,7 @@
 "nota": ""
 },
 {
-"t": 2713.72,
+"t": 2711.85,
 "tipo": "nuevo",
 "es": "traer",
 "en": "bring · brought · brought",
@@ -1736,14 +1736,14 @@
 "nota": ""
 },
 {
-"t": 2726.86,
+"t": 2724.99,
 "tipo": "pregunta",
 "q": "Las tres formas de «comprar»",
 "a": "buy · bought · bought",
-"r": 2733.72
+"r": 2731.85
 },
 {
-"t": 2738.25,
+"t": 2736.38,
 "tipo": "nuevo",
 "es": "pensar",
 "en": "think · thought · thought",
@@ -1752,14 +1752,14 @@
 "nota": ""
 },
 {
-"t": 2751.0,
+"t": 2749.13,
 "tipo": "pregunta",
 "q": "Las tres formas de «traer»",
 "a": "bring · brought · brought",
-"r": 2757.77
+"r": 2755.9
 },
 {
-"t": 2762.39,
+"t": 2760.52,
 "tipo": "nuevo",
 "es": "luchar / pelear",
 "en": "fight · fought · fought",
@@ -1768,21 +1768,21 @@
 "nota": ""
 },
 {
-"t": 2776.07,
+"t": 2774.2,
 "tipo": "pregunta",
 "q": "Participio de «comprar»",
 "a": "bought",
-"r": 2781.32
+"r": 2779.45
 },
 {
-"t": 2783.35,
+"t": 2781.49,
 "tipo": "pregunta",
 "q": "Las tres formas de «pensar»",
 "a": "think · thought · thought",
-"r": 2790.19
+"r": 2788.33
 },
 {
-"t": 2794.66,
+"t": 2792.79,
 "tipo": "nuevo",
 "es": "coger / atrapar",
 "en": "catch · caught · caught",
@@ -1791,21 +1791,21 @@
 "nota": ""
 },
 {
-"t": 2808.84,
+"t": 2806.97,
 "tipo": "pregunta",
 "q": "Pasado de «traer»",
 "a": "brought",
-"r": 2813.8
+"r": 2811.94
 },
 {
-"t": 2815.9,
+"t": 2814.03,
 "tipo": "pregunta",
 "q": "Las tres formas de «luchar / pelear»",
 "a": "fight · fought · fought",
-"r": 2823.54
+"r": 2821.67
 },
 {
-"t": 2827.96,
+"t": 2826.1,
 "tipo": "nuevo",
 "es": "enseñar",
 "en": "teach · taught · taught",
@@ -1814,21 +1814,21 @@
 "nota": ""
 },
 {
-"t": 2841.64,
+"t": 2839.77,
 "tipo": "pregunta",
 "q": "Participio de «pensar»",
 "a": "thought",
-"r": 2846.87
+"r": 2845.0
 },
 {
-"t": 2848.93,
+"t": 2847.06,
 "tipo": "pregunta",
 "q": "Las tres formas de «coger / atrapar»",
 "a": "catch · caught · caught",
-"r": 2856.52
+"r": 2854.65
 },
 {
-"t": 2861.34,
+"t": 2859.47,
 "tipo": "nuevo",
 "es": "decir",
 "en": "say · said · said",
@@ -1837,28 +1837,28 @@
 "nota": "Fíjate en cómo suena: said."
 },
 {
-"t": 2876.53,
+"t": 2874.66,
 "tipo": "frase",
 "q": "Ayer compré pan.",
 "a": "Yesterday I bought bread.",
-"r": 2884.79
+"r": 2882.92
 },
 {
-"t": 2889.07,
+"t": 2887.21,
 "tipo": "pregunta",
 "q": "Pasado de «luchar / pelear»",
 "a": "fought",
-"r": 2894.95
+"r": 2893.09
 },
 {
-"t": 2897.03,
+"t": 2895.16,
 "tipo": "pregunta",
 "q": "Las tres formas de «enseñar»",
 "a": "teach · taught · taught",
-"r": 2904.0
+"r": 2902.13
 },
 {
-"t": 2908.77,
+"t": 2906.9,
 "tipo": "nuevo",
 "es": "pagar",
 "en": "pay · paid · paid",
@@ -1867,28 +1867,28 @@
 "nota": ""
 },
 {
-"t": 2921.9,
+"t": 2920.04,
 "tipo": "frase",
 "q": "Trajo una tarta a la fiesta.",
 "a": "She brought a cake to the party.",
-"r": 2930.78
+"r": 2928.91
 },
 {
-"t": 2935.1,
+"t": 2933.24,
 "tipo": "pregunta",
 "q": "Participio de «coger / atrapar»",
 "a": "caught",
-"r": 2940.99
+"r": 2939.13
 },
 {
-"t": 2943.1,
+"t": 2941.23,
 "tipo": "pregunta",
 "q": "Las tres formas de «decir»",
 "a": "say · said · said",
-"r": 2949.89
+"r": 2948.03
 },
 {
-"t": 2954.37,
+"t": 2952.51,
 "tipo": "nuevo",
 "es": "poner / tumbar (algo o a alguien)",
 "en": "lay · laid · laid",
@@ -1897,28 +1897,28 @@
 "nota": "lay es poner o tumbar algo o a alguien. No lo confundas con lie, tumbarse uno mismo, que sale en la última sesión."
 },
 {
-"t": 2977.07,
+"t": 2975.21,
 "tipo": "frase",
 "q": "Pensé que era una buena idea.",
 "a": "I thought it was a good idea.",
-"r": 2985.97
+"r": 2984.1
 },
 {
-"t": 2990.21,
+"t": 2988.35,
 "tipo": "pregunta",
 "q": "Pasado de «enseñar»",
 "a": "taught",
-"r": 2995.53
+"r": 2993.66
 },
 {
-"t": 2997.6,
+"t": 2995.73,
 "tipo": "pregunta",
 "q": "Las tres formas de «pagar»",
 "a": "pay · paid · paid",
-"r": 3004.36
+"r": 3002.49
 },
 {
-"t": 3009.02,
+"t": 3007.15,
 "tipo": "nuevo",
 "es": "hacer / fabricar",
 "en": "make · made · made",
@@ -1927,28 +1927,28 @@
 "nota": ""
 },
 {
-"t": 3023.35,
+"t": 3021.49,
 "tipo": "frase",
 "q": "Los dos hermanos se pelearon en la boda.",
 "a": "The two brothers fought at the wedding.",
-"r": 3032.88
+"r": 3031.01
 },
 {
-"t": 3037.27,
+"t": 3035.4,
 "tipo": "pregunta",
 "q": "Participio de «decir»",
 "a": "said",
-"r": 3042.43
+"r": 3040.57
 },
 {
-"t": 3044.52,
+"t": 3042.65,
 "tipo": "pregunta",
 "q": "Las tres formas de «poner / tumbar (algo o a alguien)»",
 "a": "lay · laid · laid",
-"r": 3051.87
+"r": 3050.01
 },
 {
-"t": 3056.53,
+"t": 3054.66,
 "tipo": "nuevo",
 "es": "tener / haber",
 "en": "have · had · had",
@@ -1957,28 +1957,28 @@
 "nota": ""
 },
 {
-"t": 3069.99,
+"t": 3068.13,
 "tipo": "frase",
 "q": "Cogí el último autobús a casa.",
 "a": "I caught the last bus home.",
-"r": 3079.08
+"r": 3077.21
 },
 {
-"t": 3083.33,
+"t": 3081.46,
 "tipo": "pregunta",
 "q": "Pasado de «pagar»",
 "a": "paid",
-"r": 3088.25
+"r": 3086.39
 },
 {
-"t": 3090.37,
+"t": 3088.51,
 "tipo": "pregunta",
 "q": "Las tres formas de «hacer / fabricar»",
 "a": "make · made · made",
-"r": 3097.94
+"r": 3096.07
 },
 {
-"t": 3102.69,
+"t": 3100.83,
 "tipo": "nuevo",
 "es": "oír",
 "en": "hear · heard · heard",
@@ -1987,335 +1987,335 @@
 "nota": "Fíjate: hear y heard no suenan igual."
 },
 {
-"t": 3119.73,
+"t": 3117.86,
 "tipo": "frase",
 "q": "Mi padre me enseñó a nadar.",
 "a": "My father taught me to swim.",
-"r": 3128.53
+"r": 3126.66
 },
 {
-"t": 3132.9,
+"t": 3131.04,
 "tipo": "pregunta",
 "q": "Participio de «poner / tumbar (algo o a alguien)»",
 "a": "laid",
-"r": 3138.61
+"r": 3136.75
 },
 {
-"t": 3140.73,
+"t": 3138.86,
 "tipo": "pregunta",
 "q": "Las tres formas de «tener / haber»",
 "a": "have · had · had",
-"r": 3148.14
+"r": 3146.27
 },
 {
-"t": 3152.46,
+"t": 3150.6,
 "tipo": "aviso",
 "tit": "Seguimos repasando"
 },
 {
-"t": 3153.94,
+"t": 3152.07,
 "tipo": "frase",
 "q": "Dijo adiós y se fue.",
 "a": "He said goodbye and left.",
-"r": 3162.45
+"r": 3160.58
 },
 {
-"t": 3166.7,
+"t": 3164.83,
 "tipo": "pregunta",
 "q": "Pasado de «hacer / fabricar»",
 "a": "made",
-"r": 3172.45
+"r": 3170.58
 },
 {
-"t": 3174.61,
+"t": 3172.74,
 "tipo": "pregunta",
 "q": "Las tres formas de «oír»",
 "a": "hear · heard · heard",
-"r": 3181.37
+"r": 3179.5
 },
 {
-"t": 3185.94,
+"t": 3184.07,
 "tipo": "frase",
 "q": "Pagué la cuenta con tarjeta.",
 "a": "I paid the bill by card.",
-"r": 3194.67
+"r": 3192.8
 },
 {
-"t": 3198.92,
+"t": 3197.05,
 "tipo": "pregunta",
 "q": "Participio de «tener / haber»",
 "a": "had",
-"r": 3204.63
+"r": 3202.76
 },
 {
-"t": 3206.65,
+"t": 3204.79,
 "tipo": "frase",
 "q": "Tumbó al bebé en la cama.",
 "a": "She laid the baby on the bed.",
-"r": 3215.31
+"r": 3213.44
 },
 {
-"t": 3219.68,
+"t": 3217.81,
 "tipo": "pregunta",
 "q": "Pasado de «oír»",
 "a": "heard",
-"r": 3224.67
+"r": 3222.81
 },
 {
-"t": 3226.74,
+"t": 3224.88,
 "tipo": "frase",
 "q": "El domingo hicimos una paella.",
 "a": "We made a paella on Sunday.",
-"r": 3235.75
+"r": 3233.88
 },
 {
-"t": 3240.27,
+"t": 3238.41,
 "tipo": "frase",
 "q": "Lo pasamos genial en Tailandia.",
 "a": "We had a great time in Thailand.",
-"r": 3249.41
+"r": 3247.54
 },
 {
-"t": 3254.12,
+"t": 3252.26,
 "tipo": "frase",
 "q": "Oí un ruido raro.",
 "a": "I heard a strange noise.",
-"r": 3262.56
+"r": 3260.7
 },
 {
-"t": 3266.83,
+"t": 3264.96,
 "tipo": "aviso",
 "tit": "Ahora, con «have»"
 },
 {
-"t": 3270.47,
+"t": 3268.6,
 "tipo": "frase",
 "q": "¿Has oído la noticia?",
 "a": "Have you heard the news?",
-"r": 3279.42
+"r": 3277.55
 },
 {
-"t": 3283.43,
+"t": 3281.57,
 "tipo": "frase",
 "q": "He cometido un error.",
 "a": "I've made a mistake.",
-"r": 3292.39
+"r": 3290.52
 },
 {
-"t": 3296.27,
+"t": 3294.41,
 "tipo": "frase",
 "q": "Lo he dicho muchas veces.",
 "a": "I've said it many times.",
-"r": 3305.62
+"r": 3303.75
 },
 {
-"t": 3309.9,
+"t": 3308.03,
 "tipo": "frase",
 "q": "¿Has pagado el alquiler?",
 "a": "Have you paid the rent?",
-"r": 3318.78
+"r": 3316.92
 },
 {
-"t": 3322.61,
+"t": 3320.74,
 "tipo": "frase",
 "q": "¿Lo has pensado?",
 "a": "Have you thought about it?",
-"r": 3331.31
+"r": 3329.45
 },
 {
-"t": 3335.18,
+"t": 3333.31,
 "tipo": "frase",
 "q": "Han luchado por sus derechos.",
 "a": "They have fought for their rights.",
-"r": 3344.69
+"r": 3342.83
 },
 {
-"t": 3348.96,
+"t": 3347.09,
 "tipo": "frase",
 "q": "¿Has traído el paraguas?",
 "a": "Have you brought your umbrella?",
-"r": 3358.04
+"r": 3356.18
 },
 {
-"t": 3362.08,
+"t": 3360.22,
 "tipo": "frase",
 "q": "Nunca he comprado nada por internet.",
 "a": "I've never bought anything online.",
-"r": 3371.82
+"r": 3369.95
 },
 {
-"t": 3376.32,
+"t": 3374.46,
 "tipo": "frase",
 "q": "He tenido un día muy ajetreado.",
 "a": "I've had a busy day.",
-"r": 3385.81
+"r": 3383.95
 },
 {
-"t": 3389.69,
+"t": 3387.82,
 "tipo": "frase",
 "q": "¿Has puesto la mesa?",
 "a": "Have you laid the table?",
-"r": 3398.53
+"r": 3396.66
 },
 {
-"t": 3402.33,
+"t": 3400.47,
 "tipo": "frase",
 "q": "Me ha enseñado mucho.",
 "a": "She has taught me a lot.",
-"r": 3411.44
+"r": 3409.58
 },
 {
-"t": 3415.5,
+"t": 3413.64,
 "tipo": "frase",
 "q": "He pillado un resfriado.",
 "a": "I've caught a cold.",
-"r": 3424.63
+"r": 3422.76
 },
 {
-"t": 3428.5,
+"t": 3426.64,
 "tipo": "aviso",
 "tit": "Ronda rápida: ¿qué verbo es?"
 },
 {
-"t": 3433.51,
+"t": 3431.64,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «laid»?",
 "a": "lay · poner / tumbar (algo o a alguien)",
-"r": 3438.94
+"r": 3437.07
 },
 {
-"t": 3442.3,
+"t": 3440.43,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «said»?",
 "a": "say · decir",
-"r": 3447.7
+"r": 3445.83
 },
 {
-"t": 3450.53,
+"t": 3448.66,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «caught»?",
 "a": "catch · coger / atrapar",
-"r": 3455.95
+"r": 3454.08
 },
 {
-"t": 3459.51,
+"t": 3457.64,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «heard»?",
 "a": "hear · oír",
-"r": 3464.9
+"r": 3463.03
 },
 {
-"t": 3467.49,
+"t": 3465.62,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «paid»?",
 "a": "pay · pagar",
-"r": 3472.93
+"r": 3471.06
 },
 {
-"t": 3475.63,
+"t": 3473.76,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «had»?",
 "a": "have · tener / haber",
-"r": 3480.97
+"r": 3479.11
 },
 {
-"t": 3484.31,
+"t": 3482.44,
 "tipo": "aviso",
 "tit": "Repaso de sesiones anteriores"
 },
 {
-"t": 3487.03,
+"t": 3485.17,
 "tipo": "pregunta",
 "q": "Las tres formas de «prestar»",
 "a": "lend · lent · lent",
-"r": 3493.88
+"r": 3492.01
 },
 {
-"t": 3498.5,
+"t": 3496.63,
 "tipo": "frase",
 "q": "Anoche dormí ocho horas.",
 "a": "I slept eight hours last night.",
-"r": 3507.31
+"r": 3505.45
 },
 {
-"t": 3511.98,
+"t": 3510.12,
 "tipo": "pregunta",
 "q": "Participio de «costar»",
 "a": "cost",
-"r": 3517.29
+"r": 3515.42
 },
 {
-"t": 3519.42,
+"t": 3517.56,
 "tipo": "frase",
 "q": "La noticia se ha extendido muy rápido.",
 "a": "The news has spread very fast.",
-"r": 3529.55
+"r": 3527.69
 },
 {
-"t": 3534.18,
+"t": 3532.32,
 "tipo": "pregunta",
 "q": "Las tres formas de «doblar / torcer»",
 "a": "bend · bent · bent",
-"r": 3541.76
+"r": 3539.89
 },
 {
-"t": 3546.29,
+"t": 3544.43,
 "tipo": "frase",
 "q": "Renunció a su trabajo en mayo.",
 "a": "She quit her job in May.",
-"r": 3555.35
+"r": 3553.48
 },
 {
-"t": 3559.53,
+"t": 3557.66,
 "tipo": "pregunta",
 "q": "Participio de «cortar»",
 "a": "cut",
-"r": 3564.79
+"r": 3562.93
 },
 {
-"t": 3566.84,
+"t": 3564.97,
 "tipo": "frase",
 "q": "¿Dónde has puesto mi móvil?",
 "a": "Where have you put my phone?",
-"r": 3575.97
+"r": 3574.11
 },
 {
-"t": 3580.14,
+"t": 3578.27,
 "tipo": "aviso",
 "tit": "Una historia"
 },
 {
-"t": 3585.62,
+"t": 3583.75,
 "tipo": "historia",
 "q": "On Sunday I made a paella for my friends.",
 "a": "El domingo hice una paella para mis amigos."
 },
 {
-"t": 3593.47,
+"t": 3591.6,
 "tipo": "historia",
 "q": "I bought the rice and the seafood at the market.",
 "a": "Compré el arroz y el marisco en el mercado."
 },
 {
-"t": 3600.9,
+"t": 3599.03,
 "tipo": "historia",
 "q": "My friends brought wine, and we had lunch on the terrace.",
 "a": "Mis amigos trajeron vino y comimos en la terraza."
 },
 {
-"t": 3609.56,
+"t": 3607.69,
 "tipo": "historia",
 "q": "Everybody said it was delicious.",
 "a": "Todos dijeron que estaba buenísima."
 },
 {
-"t": 3616.05,
+"t": 3614.18,
 "tipo": "historia",
 "q": "My father taught me this recipe, and I thought about him all day.",
 "a": "Mi padre me enseñó esta receta, y pensé en él todo el día."
 },
 {
-"t": 3625.83,
+"t": 3623.96,
 "tipo": "historia_entera",
 "lineas": [
 "On Sunday I made a paella for my friends.",
@@ -2326,19 +2326,19 @@
 ]
 },
 {
-"t": 3653.89,
+"t": 3652.02,
 "tipo": "titulo",
 "tit": "Sesión 5 de 9",
 "sub": "Cambia la vocal"
 },
 {
-"t": 3656.65,
+"t": 3654.78,
 "tipo": "truco",
 "tit": "Cambia la vocal",
 "txt": "Quinta familia: pasado y participio iguales, pero cambia la vocal de dentro: find, found, found. tell, told, told. sell, sold, sold. sit, sat, sat. win, won, won. Escucha bien el cambio de vocal."
 },
 {
-"t": 3672.98,
+"t": 3671.11,
 "tipo": "nuevo",
 "es": "encontrar",
 "en": "find · found · found",
@@ -2347,7 +2347,7 @@
 "nota": ""
 },
 {
-"t": 3686.83,
+"t": 3684.96,
 "tipo": "nuevo",
 "es": "contar / decir",
 "en": "tell · told · told",
@@ -2356,14 +2356,14 @@
 "nota": ""
 },
 {
-"t": 3700.52,
+"t": 3698.65,
 "tipo": "pregunta",
 "q": "Las tres formas de «encontrar»",
 "a": "find · found · found",
-"r": 3707.59
+"r": 3705.72
 },
 {
-"t": 3712.09,
+"t": 3710.23,
 "tipo": "nuevo",
 "es": "vender",
 "en": "sell · sold · sold",
@@ -2372,14 +2372,14 @@
 "nota": ""
 },
 {
-"t": 3725.22,
+"t": 3723.35,
 "tipo": "pregunta",
 "q": "Las tres formas de «contar / decir»",
 "a": "tell · told · told",
-"r": 3732.68
+"r": 3730.81
 },
 {
-"t": 3737.39,
+"t": 3735.52,
 "tipo": "nuevo",
 "es": "sujetar / sostener",
 "en": "hold · held · held",
@@ -2388,21 +2388,21 @@
 "nota": ""
 },
 {
-"t": 3751.53,
+"t": 3749.67,
 "tipo": "pregunta",
 "q": "Participio de «encontrar»",
 "a": "found",
-"r": 3756.95
+"r": 3755.08
 },
 {
-"t": 3759.11,
+"t": 3757.25,
 "tipo": "pregunta",
 "q": "Las tres formas de «vender»",
 "a": "sell · sold · sold",
-"r": 3765.91
+"r": 3764.04
 },
 {
-"t": 3770.51,
+"t": 3768.64,
 "tipo": "nuevo",
 "es": "estar de pie",
 "en": "stand · stood · stood",
@@ -2411,21 +2411,21 @@
 "nota": ""
 },
 {
-"t": 3784.1,
+"t": 3782.23,
 "tipo": "pregunta",
 "q": "Pasado de «contar / decir»",
 "a": "told",
-"r": 3789.75
+"r": 3787.88
 },
 {
-"t": 3791.91,
+"t": 3790.05,
 "tipo": "pregunta",
 "q": "Las tres formas de «sujetar / sostener»",
 "a": "hold · held · held",
-"r": 3799.67
+"r": 3797.8
 },
 {
-"t": 3804.11,
+"t": 3802.25,
 "tipo": "nuevo",
 "es": "entender",
 "en": "understand · understood · understood",
@@ -2434,21 +2434,21 @@
 "nota": ""
 },
 {
-"t": 3818.86,
+"t": 3816.99,
 "tipo": "pregunta",
 "q": "Participio de «vender»",
 "a": "sold",
-"r": 3824.0
+"r": 3822.13
 },
 {
-"t": 3826.2,
+"t": 3824.33,
 "tipo": "pregunta",
 "q": "Las tres formas de «estar de pie»",
 "a": "stand · stood · stood",
-"r": 3833.4
+"r": 3831.53
 },
 {
-"t": 3838.06,
+"t": 3836.19,
 "tipo": "nuevo",
 "es": "sentarse",
 "en": "sit · sat · sat",
@@ -2457,28 +2457,28 @@
 "nota": ""
 },
 {
-"t": 3852.51,
+"t": 3850.65,
 "tipo": "frase",
 "q": "Encontré mis gafas debajo del sofá.",
 "a": "I found my glasses under the sofa.",
-"r": 3861.79
+"r": 3859.92
 },
 {
-"t": 3866.52,
+"t": 3864.65,
 "tipo": "pregunta",
 "q": "Pasado de «sujetar / sostener»",
 "a": "held",
-"r": 3872.44
+"r": 3870.57
 },
 {
-"t": 3874.55,
+"t": 3872.68,
 "tipo": "pregunta",
 "q": "Las tres formas de «entender»",
 "a": "understand · understood · understood",
-"r": 3881.54
+"r": 3879.67
 },
 {
-"t": 3886.69,
+"t": 3884.82,
 "tipo": "nuevo",
 "es": "ganar",
 "en": "win · won · won",
@@ -2487,28 +2487,28 @@
 "nota": "won suena igual que one, el número uno."
 },
 {
-"t": 3902.16,
+"t": 3900.3,
 "tipo": "frase",
 "q": "Me contó un secreto.",
 "a": "She told me a secret.",
-"r": 3910.7
+"r": 3908.83
 },
 {
-"t": 3914.79,
+"t": 3912.92,
 "tipo": "pregunta",
 "q": "Participio de «estar de pie»",
 "a": "stood",
-"r": 3920.42
+"r": 3918.55
 },
 {
-"t": 3922.52,
+"t": 3920.66,
 "tipo": "pregunta",
 "q": "Las tres formas de «sentarse»",
 "a": "sit · sat · sat",
-"r": 3929.6
+"r": 3927.74
 },
 {
-"t": 3934.31,
+"t": 3932.44,
 "tipo": "nuevo",
 "es": "disparar",
 "en": "shoot · shot · shot",
@@ -2517,28 +2517,28 @@
 "nota": "shoot también es rodar una película."
 },
 {
-"t": 3951.29,
+"t": 3949.43,
 "tipo": "frase",
 "q": "Vendimos nuestro coche viejo.",
 "a": "We sold our old car.",
-"r": 3960.19
+"r": 3958.32
 },
 {
-"t": 3964.38,
+"t": 3962.51,
 "tipo": "pregunta",
 "q": "Pasado de «entender»",
 "a": "understood",
-"r": 3969.75
+"r": 3967.88
 },
 {
-"t": 3972.04,
+"t": 3970.17,
 "tipo": "pregunta",
 "q": "Las tres formas de «ganar»",
 "a": "win · won · won",
-"r": 3978.85
+"r": 3976.98
 },
 {
-"t": 3983.16,
+"t": 3981.3,
 "tipo": "nuevo",
 "es": "colgar",
 "en": "hang · hung · hung",
@@ -2547,28 +2547,28 @@
 "nota": ""
 },
 {
-"t": 3996.2,
+"t": 3994.33,
 "tipo": "frase",
 "q": "Sostuvo al bebé en brazos.",
 "a": "She held the baby in her arms.",
-"r": 4005.17
+"r": 4003.3
 },
 {
-"t": 4009.8,
+"t": 4007.94,
 "tipo": "pregunta",
 "q": "Participio de «sentarse»",
 "a": "sat",
-"r": 4015.29
+"r": 4013.43
 },
 {
-"t": 4017.42,
+"t": 4015.55,
 "tipo": "pregunta",
 "q": "Las tres formas de «disparar»",
 "a": "shoot · shot · shot",
-"r": 4024.35
+"r": 4022.49
 },
 {
-"t": 4029.11,
+"t": 4027.24,
 "tipo": "nuevo",
 "es": "pegar / atascar",
 "en": "stick · stuck · stuck",
@@ -2577,28 +2577,28 @@
 "nota": ""
 },
 {
-"t": 4043.37,
+"t": 4041.5,
 "tipo": "frase",
 "q": "Estuvimos de pie en la cola una hora.",
 "a": "We stood in the queue for an hour.",
-"r": 4052.63
+"r": 4050.76
 },
 {
-"t": 4056.94,
+"t": 4055.07,
 "tipo": "pregunta",
 "q": "Pasado de «ganar»",
 "a": "won",
-"r": 4061.92
+"r": 4060.06
 },
 {
-"t": 4063.94,
+"t": 4062.08,
 "tipo": "pregunta",
 "q": "Las tres formas de «colgar»",
 "a": "hang · hung · hung",
-"r": 4070.81
+"r": 4068.94
 },
 {
-"t": 4075.25,
+"t": 4073.38,
 "tipo": "nuevo",
 "es": "brillar",
 "en": "shine · shone · shone",
@@ -2607,28 +2607,28 @@
 "nota": ""
 },
 {
-"t": 4088.4,
+"t": 4086.53,
 "tipo": "frase",
 "q": "Lo entendí todo en la película.",
 "a": "I understood everything in the film.",
-"r": 4097.43
+"r": 4095.56
 },
 {
-"t": 4101.84,
+"t": 4099.98,
 "tipo": "pregunta",
 "q": "Participio de «disparar»",
 "a": "shot",
-"r": 4107.26
+"r": 4105.39
 },
 {
-"t": 4109.37,
+"t": 4107.5,
 "tipo": "pregunta",
 "q": "Las tres formas de «pegar / atascar»",
 "a": "stick · stuck · stuck",
-"r": 4116.96
+"r": 4115.09
 },
 {
-"t": 4121.58,
+"t": 4119.71,
 "tipo": "nuevo",
 "es": "conseguir / recibir / ponerse",
 "en": "get · got · got / gotten",
@@ -2637,342 +2637,342 @@
 "nota": "En británico el participio es got; en americano, gotten."
 },
 {
-"t": 4142.18,
+"t": 4140.31,
 "tipo": "frase",
 "q": "Nos sentamos en la primera fila.",
 "a": "We sat in the front row.",
-"r": 4151.28
+"r": 4149.41
 },
 {
-"t": 4155.34,
+"t": 4153.47,
 "tipo": "pregunta",
 "q": "Pasado de «colgar»",
 "a": "hung",
-"r": 4160.38
+"r": 4158.52
 },
 {
-"t": 4162.45,
+"t": 4160.58,
 "tipo": "pregunta",
 "q": "Las tres formas de «brillar»",
 "a": "shine · shone · shone",
-"r": 4169.3
+"r": 4167.43
 },
 {
-"t": 4174.13,
+"t": 4172.26,
 "tipo": "aviso",
 "tit": "Seguimos repasando"
 },
 {
-"t": 4175.61,
+"t": 4173.74,
 "tipo": "frase",
 "q": "España ganó el partido.",
 "a": "Spain won the match.",
-"r": 4184.3
+"r": 4182.43
 },
 {
-"t": 4188.3,
+"t": 4186.43,
 "tipo": "pregunta",
 "q": "Participio de «pegar / atascar»",
 "a": "stuck",
-"r": 4194.23
+"r": 4192.36
 },
 {
-"t": 4196.4,
+"t": 4194.53,
 "tipo": "pregunta",
 "q": "Las tres formas de «conseguir / recibir / ponerse»",
 "a": "get · got · got / gotten",
-"r": 4204.8
+"r": 4202.94
 },
 {
-"t": 4210.12,
+"t": 4208.26,
 "tipo": "frase",
 "q": "El policía disparó a las ruedas.",
 "a": "The police officer shot at the tyres.",
-"r": 4219.26
+"r": 4217.39
 },
 {
-"t": 4224.03,
+"t": 4222.17,
 "tipo": "pregunta",
 "q": "Pasado de «brillar»",
 "a": "shone",
-"r": 4229.08
+"r": 4227.21
 },
 {
-"t": 4231.2,
+"t": 4229.33,
 "tipo": "frase",
 "q": "Colgué el abrigo detrás de la puerta.",
 "a": "I hung my coat behind the door.",
-"r": 4240.37
+"r": 4238.5
 },
 {
-"t": 4244.91,
+"t": 4243.04,
 "tipo": "pregunta",
 "q": "Participio de «conseguir / recibir / ponerse»",
 "a": "got / gotten",
-"r": 4251.65
+"r": 4249.78
 },
 {
-"t": 4254.5,
+"t": 4252.63,
 "tipo": "frase",
 "q": "Pegué una foto en la nevera.",
 "a": "I stuck a photo on the fridge.",
-"r": 4263.34
+"r": 4261.48
 },
 {
-"t": 4267.81,
+"t": 4265.95,
 "tipo": "frase",
 "q": "El sol brilló todo el día.",
 "a": "The sun shone all day.",
-"r": 4276.5
+"r": 4274.64
 },
 {
-"t": 4280.59,
+"t": 4278.72,
 "tipo": "frase",
 "q": "Conseguí un trabajo nuevo en marzo.",
 "a": "I got a new job in March.",
-"r": 4289.85
+"r": 4287.98
 },
 {
-"t": 4294.21,
+"t": 4292.34,
 "tipo": "aviso",
 "tit": "Ahora, con «have»"
 },
 {
-"t": 4297.85,
+"t": 4295.99,
 "tipo": "frase",
 "q": "Han vendido todas las entradas.",
 "a": "They have sold all the tickets.",
-"r": 4307.49
+"r": 4305.62
 },
 {
-"t": 4311.84,
+"t": 4309.97,
 "tipo": "frase",
 "q": "La puerta se ha vuelto a atascar.",
 "a": "The door has stuck again.",
-"r": 4321.41
+"r": 4319.54
 },
 {
-"t": 4325.5,
+"t": 4323.63,
 "tipo": "frase",
 "q": "¿Has tendido la ropa?",
 "a": "Have you hung the washing out?",
-"r": 4334.43
+"r": 4332.56
 },
 {
-"t": 4338.52,
+"t": 4336.65,
 "tipo": "frase",
 "q": "Nunca he ganado nada.",
 "a": "I've never won anything.",
-"r": 4347.58
+"r": 4345.71
 },
 {
-"t": 4351.54,
+"t": 4349.68,
 "tipo": "frase",
 "q": "Han rodado una película en nuestro pueblo.",
 "a": "They have shot a film in our town.",
-"r": 4361.56
+"r": 4359.7
 },
 {
-"t": 4366.13,
+"t": 4364.26,
 "tipo": "frase",
 "q": "El sol ha brillado todos los días esta semana.",
 "a": "The sun has shone every day this week.",
-"r": 4376.43
+"r": 4374.56
 },
 {
-"t": 4381.02,
+"t": 4379.15,
 "tipo": "frase",
 "q": "Mi hermana se ha casado.",
 "a": "My sister has got married.",
-"r": 4390.14
+"r": 4388.27
 },
 {
-"t": 4394.4,
+"t": 4392.54,
 "tipo": "frase",
 "q": "¡Te lo he dicho cien veces!",
 "a": "I've told you a hundred times!",
-"r": 4403.55
+"r": 4401.68
 },
 {
-"t": 4408.13,
+"t": 4406.26,
 "tipo": "frase",
 "q": "¿Alguna vez te has sentado en la primera fila?",
 "a": "Have you ever sat in the front row?",
-"r": 4418.19
+"r": 4416.33
 },
 {
-"t": 4422.57,
+"t": 4420.7,
 "tipo": "frase",
 "q": "¿Alguna vez has sostenido una serpiente?",
 "a": "Have you ever held a snake?",
-"r": 4432.56
+"r": 4430.69
 },
 {
-"t": 4436.62,
+"t": 4434.75,
 "tipo": "frase",
 "q": "¿Has entendido la pregunta?",
 "a": "Have you understood the question?",
-"r": 4445.86
+"r": 4444.0
 },
 {
-"t": 4449.99,
+"t": 4448.12,
 "tipo": "frase",
 "q": "¿Alguna vez te has puesto de pie en una silla para cambiar una bombilla?",
 "a": "Have you ever stood on a chair to change a light bulb?",
-"r": 4461.26
+"r": 4459.39
 },
 {
-"t": 4466.32,
+"t": 4464.46,
 "tipo": "frase",
 "q": "¿Has encontrado piso?",
 "a": "Have you found a flat?",
-"r": 4475.31
+"r": 4473.44
 },
 {
-"t": 4479.22,
+"t": 4477.35,
 "tipo": "aviso",
 "tit": "Ronda rápida: ¿qué verbo es?"
 },
 {
-"t": 4484.22,
+"t": 4482.35,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «shot»?",
 "a": "shoot · disparar",
-"r": 4489.65
+"r": 4487.78
 },
 {
-"t": 4492.59,
+"t": 4490.73,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «stuck»?",
 "a": "stick · pegar / atascar",
-"r": 4498.08
+"r": 4496.21
 },
 {
-"t": 4501.71,
+"t": 4499.84,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «found»?",
 "a": "find · encontrar",
-"r": 4507.19
+"r": 4505.32
 },
 {
-"t": 4510.26,
+"t": 4508.39,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «stood»?",
 "a": "stand · estar de pie",
-"r": 4515.68
+"r": 4513.81
 },
 {
-"t": 4518.93,
+"t": 4517.07,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «understood»?",
 "a": "understand · entender",
-"r": 4524.53
+"r": 4522.67
 },
 {
-"t": 4527.82,
+"t": 4525.95,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «won»?",
 "a": "win · ganar",
-"r": 4533.16
+"r": 4531.29
 },
 {
-"t": 4535.93,
+"t": 4534.06,
 "tipo": "aviso",
 "tit": "Repaso de sesiones anteriores"
 },
 {
-"t": 4538.65,
+"t": 4536.79,
 "tipo": "pregunta",
 "q": "Las tres formas de «costar»",
 "a": "cost · cost · cost",
-"r": 4545.55
+"r": 4543.69
 },
 {
-"t": 4550.22,
+"t": 4548.35,
 "tipo": "frase",
 "q": "Se me quemó la tostada.",
 "a": "I burnt the toast.",
-"r": 4558.79
+"r": 4556.92
 },
 {
-"t": 4562.66,
+"t": 4560.79,
 "tipo": "pregunta",
 "q": "Participio de «comprar»",
 "a": "bought",
-"r": 4567.9
+"r": 4566.03
 },
 {
-"t": 4569.94,
+"t": 4568.07,
 "tipo": "frase",
 "q": "¿Has dado de comer al perro?",
 "a": "Have you fed the dog?",
-"r": 4579.0
+"r": 4577.13
 },
 {
-"t": 4582.83,
+"t": 4580.97,
 "tipo": "pregunta",
 "q": "Las tres formas de «tener / haber»",
 "a": "have · had · had",
-"r": 4590.24
+"r": 4588.37
 },
 {
-"t": 4594.57,
+"t": 4592.7,
 "tipo": "frase",
 "q": "Me sentí muy cansado después del trabajo.",
 "a": "I felt very tired after work.",
-"r": 4604.19
+"r": 4602.32
 },
 {
-"t": 4608.8,
+"t": 4606.93,
 "tipo": "pregunta",
 "q": "Participio de «construir»",
 "a": "built",
-"r": 4614.22
+"r": 4612.35
 },
 {
-"t": 4616.32,
+"t": 4614.45,
 "tipo": "frase",
 "q": "¿Lo he deletreado bien?",
 "a": "Have I spelt it correctly?",
-"r": 4625.35
+"r": 4623.48
 },
 {
-"t": 4629.43,
+"t": 4627.56,
 "tipo": "aviso",
 "tit": "Una historia"
 },
 {
-"t": 4634.92,
+"t": 4633.05,
 "tipo": "historia",
 "q": "Last week I sold my old bike.",
 "a": "La semana pasada vendí mi bici vieja."
 },
 {
-"t": 4641.65,
+"t": 4639.78,
 "tipo": "historia",
 "q": "A young man found my advert and told me he wanted it.",
 "a": "Un chico encontró mi anuncio y me dijo que la quería."
 },
 {
-"t": 4650.27,
+"t": 4648.4,
 "tipo": "historia",
 "q": "We stood in the street and talked for a while.",
 "a": "Estuvimos de pie en la calle hablando un rato."
 },
 {
-"t": 4657.65,
+"t": 4655.78,
 "tipo": "historia",
 "q": "He held the bike, sat on it and smiled.",
 "a": "Sujetó la bici, se sentó en ella y sonrió."
 },
 {
-"t": 4665.39,
+"t": 4663.52,
 "tipo": "historia",
 "q": "I got fifty euros for it, and he understood that it was a fair price.",
 "a": "Saqué cincuenta euros, y él entendió que era un precio justo."
 },
 {
-"t": 4675.74,
+"t": 4673.88,
 "tipo": "historia_entera",
 "lineas": [
 "Last week I sold my old bike.",
@@ -2983,19 +2983,19 @@
 ]
 },
 {
-"t": 4703.8,
+"t": 4701.93,
 "tipo": "titulo",
 "tit": "Sesión 6 de 9",
 "sub": "I, a, u"
 },
 {
-"t": 4706.59,
+"t": 4704.72,
 "tipo": "truco",
 "tit": "I, a, u",
 "txt": "Sexta familia, y tiene música: i en el presente, a en el pasado, u en el participio: sing, sang, sung. drink, drank, drunk. swim, swam, swum. Repítelo como una canción. Y al final, tres verbos en los que el participio vuelve a ser igual que el infinitivo: come, came, come. become, became, become. run, ran, run."
 },
 {
-"t": 4731.28,
+"t": 4729.42,
 "tipo": "nuevo",
 "es": "cantar",
 "en": "sing · sang · sung",
@@ -3004,7 +3004,7 @@
 "nota": ""
 },
 {
-"t": 4744.13,
+"t": 4742.27,
 "tipo": "nuevo",
 "es": "beber",
 "en": "drink · drank · drunk",
@@ -3013,14 +3013,14 @@
 "nota": ""
 },
 {
-"t": 4757.57,
+"t": 4755.7,
 "tipo": "pregunta",
 "q": "Las tres formas de «cantar»",
 "a": "sing · sang · sung",
-"r": 4764.43
+"r": 4762.56
 },
 {
-"t": 4769.01,
+"t": 4767.14,
 "tipo": "nuevo",
 "es": "nadar",
 "en": "swim · swam · swum",
@@ -3029,14 +3029,14 @@
 "nota": ""
 },
 {
-"t": 4782.6,
+"t": 4780.74,
 "tipo": "pregunta",
 "q": "Las tres formas de «beber»",
 "a": "drink · drank · drunk",
-"r": 4789.33
+"r": 4787.46
 },
 {
-"t": 4794.05,
+"t": 4792.18,
 "tipo": "nuevo",
 "es": "empezar",
 "en": "begin · began · begun",
@@ -3045,21 +3045,21 @@
 "nota": ""
 },
 {
-"t": 4807.47,
+"t": 4805.61,
 "tipo": "pregunta",
 "q": "Participio de «cantar»",
 "a": "sung",
-"r": 4812.7
+"r": 4810.83
 },
 {
-"t": 4814.81,
+"t": 4812.94,
 "tipo": "pregunta",
 "q": "Las tres formas de «nadar»",
 "a": "swim · swam · swum",
-"r": 4821.61
+"r": 4819.75
 },
 {
-"t": 4826.46,
+"t": 4824.59,
 "tipo": "nuevo",
 "es": "sonar / llamar",
 "en": "ring · rang · rung",
@@ -3068,21 +3068,21 @@
 "nota": "En británico, ring también es llamar por teléfono."
 },
 {
-"t": 4843.81,
+"t": 4841.94,
 "tipo": "pregunta",
 "q": "Pasado de «beber»",
 "a": "drank",
-"r": 4848.87
+"r": 4847.01
 },
 {
-"t": 4851.06,
+"t": 4849.19,
 "tipo": "pregunta",
 "q": "Las tres formas de «empezar»",
 "a": "begin · began · begun",
-"r": 4858.1
+"r": 4856.23
 },
 {
-"t": 4862.87,
+"t": 4861.01,
 "tipo": "nuevo",
 "es": "hundir(se)",
 "en": "sink · sank · sunk",
@@ -3091,21 +3091,21 @@
 "nota": ""
 },
 {
-"t": 4875.69,
+"t": 4873.83,
 "tipo": "pregunta",
 "q": "Participio de «nadar»",
 "a": "swum",
-"r": 4880.85
+"r": 4878.98
 },
 {
-"t": 4882.99,
+"t": 4881.12,
 "tipo": "pregunta",
 "q": "Las tres formas de «sonar / llamar»",
 "a": "ring · rang · rung",
-"r": 4890.52
+"r": 4888.66
 },
 {
-"t": 4895.06,
+"t": 4893.19,
 "tipo": "nuevo",
 "es": "venir",
 "en": "come · came · come",
@@ -3114,28 +3114,28 @@
 "nota": ""
 },
 {
-"t": 4908.19,
+"t": 4906.33,
 "tipo": "frase",
 "q": "Cantó una canción en la boda.",
 "a": "She sang a song at the wedding.",
-"r": 4917.13
+"r": 4915.26
 },
 {
-"t": 4921.39,
+"t": 4919.52,
 "tipo": "pregunta",
 "q": "Pasado de «empezar»",
 "a": "began",
-"r": 4926.63
+"r": 4924.76
 },
 {
-"t": 4928.79,
+"t": 4926.92,
 "tipo": "pregunta",
 "q": "Las tres formas de «hundir(se)»",
 "a": "sink · sank · sunk",
-"r": 4935.62
+"r": 4933.76
 },
 {
-"t": 4940.15,
+"t": 4938.28,
 "tipo": "nuevo",
 "es": "convertirse en",
 "en": "become · became · become",
@@ -3144,28 +3144,28 @@
 "nota": ""
 },
 {
-"t": 4953.85,
+"t": 4951.98,
 "tipo": "frase",
 "q": "Bebimos café en la terraza.",
 "a": "We drank coffee on the terrace.",
-"r": 4962.73
+"r": 4960.86
 },
 {
-"t": 4967.18,
+"t": 4965.31,
 "tipo": "pregunta",
 "q": "Participio de «sonar / llamar»",
 "a": "rung",
-"r": 4973.01
+"r": 4971.14
 },
 {
-"t": 4975.13,
+"t": 4973.26,
 "tipo": "pregunta",
 "q": "Las tres formas de «venir»",
 "a": "come · came · come",
-"r": 4981.9
+"r": 4980.04
 },
 {
-"t": 4986.6,
+"t": 4984.73,
 "tipo": "nuevo",
 "es": "correr",
 "en": "run · ran · run",
@@ -3174,314 +3174,314 @@
 "nota": ""
 },
 {
-"t": 4999.95,
+"t": 4998.08,
 "tipo": "frase",
 "q": "Nadamos en el mar todos los días.",
 "a": "We swam in the sea every day.",
-"r": 5009.21
+"r": 5007.35
 },
 {
-"t": 5013.64,
+"t": 5011.77,
 "tipo": "pregunta",
 "q": "Pasado de «hundir(se)»",
 "a": "sank",
-"r": 5018.75
+"r": 5016.88
 },
 {
-"t": 5020.91,
+"t": 5019.04,
 "tipo": "pregunta",
 "q": "Las tres formas de «convertirse en»",
 "a": "become · became · become",
-"r": 5028.17
+"r": 5026.31
 },
 {
-"t": 5033.05,
+"t": 5031.19,
 "tipo": "aviso",
 "tit": "Seguimos repasando"
 },
 {
-"t": 5034.53,
+"t": 5032.67,
 "tipo": "frase",
 "q": "La película empezó a las ocho.",
 "a": "The film began at eight.",
-"r": 5043.53
+"r": 5041.66
 },
 {
-"t": 5047.59,
+"t": 5045.73,
 "tipo": "pregunta",
 "q": "Participio de «venir»",
 "a": "come",
-"r": 5052.71
+"r": 5050.84
 },
 {
-"t": 5054.73,
+"t": 5052.87,
 "tipo": "pregunta",
 "q": "Las tres formas de «correr»",
 "a": "run · ran · run",
-"r": 5061.56
+"r": 5059.7
 },
 {
-"t": 5066.13,
+"t": 5064.26,
 "tipo": "frase",
 "q": "El teléfono sonó a medianoche.",
 "a": "The phone rang at midnight.",
-"r": 5075.19
+"r": 5073.32
 },
 {
-"t": 5079.43,
+"t": 5077.56,
 "tipo": "pregunta",
 "q": "Pasado de «convertirse en»",
 "a": "became",
-"r": 5084.93
+"r": 5083.06
 },
 {
-"t": 5087.14,
+"t": 5085.28,
 "tipo": "frase",
 "q": "El barco se hundió en la tormenta.",
 "a": "The ship sank in the storm.",
-"r": 5096.18
+"r": 5094.32
 },
 {
-"t": 5100.38,
+"t": 5098.51,
 "tipo": "pregunta",
 "q": "Participio de «correr»",
 "a": "run",
-"r": 5105.56
+"r": 5103.69
 },
 {
-"t": 5107.6,
+"t": 5105.73,
 "tipo": "frase",
 "q": "Mis amigos vinieron a cenar.",
 "a": "My friends came to dinner.",
-"r": 5116.54
+"r": 5114.67
 },
 {
-"t": 5120.66,
+"t": 5118.8,
 "tipo": "frase",
 "q": "Se hizo médico.",
 "a": "He became a doctor.",
-"r": 5128.92
+"r": 5127.06
 },
 {
-"t": 5132.75,
+"t": 5130.88,
 "tipo": "frase",
 "q": "Esta mañana corrí cinco kilómetros.",
 "a": "I ran five kilometres this morning.",
-"r": 5142.16
+"r": 5140.29
 },
 {
-"t": 5146.96,
+"t": 5145.09,
 "tipo": "aviso",
 "tit": "Ahora, con «have»"
 },
 {
-"t": 5150.61,
+"t": 5148.74,
 "tipo": "frase",
 "q": "Hoy he bebido demasiado café.",
 "a": "I've drunk too much coffee today.",
-"r": 5159.97
+"r": 5158.11
 },
 {
-"t": 5164.56,
+"t": 5162.69,
 "tipo": "frase",
 "q": "¿Ha sonado el timbre?",
 "a": "Has the bell rung?",
-"r": 5173.4
+"r": 5171.54
 },
 {
-"t": 5177.13,
+"t": 5175.26,
 "tipo": "frase",
 "q": "¿Ha empezado la clase?",
 "a": "Has the class begun?",
-"r": 5186.07
+"r": 5184.21
 },
 {
-"t": 5189.99,
+"t": 5188.12,
 "tipo": "frase",
 "q": "¿Alguna vez has nadado en un lago?",
 "a": "Have you ever swum in a lake?",
-"r": 5199.54
+"r": 5197.67
 },
 {
-"t": 5203.68,
+"t": 5201.81,
 "tipo": "frase",
 "q": "¿Alguna vez has cantado en público?",
 "a": "Have you ever sung in public?",
-"r": 5213.28
+"r": 5211.41
 },
 {
-"t": 5217.38,
+"t": 5215.51,
 "tipo": "frase",
 "q": "Nunca he corrido una maratón.",
 "a": "I've never run a marathon.",
-"r": 5226.9
+"r": 5225.03
 },
 {
-"t": 5231.1,
+"t": 5229.23,
 "tipo": "frase",
 "q": "El barco se ha hundido.",
 "a": "The boat has sunk.",
-"r": 5240.07
+"r": 5238.2
 },
 {
-"t": 5243.86,
+"t": 5241.99,
 "tipo": "frase",
 "q": "Mis amigos han venido a verme.",
 "a": "My friends have come to see me.",
-"r": 5253.31
+"r": 5251.44
 },
 {
-"t": 5257.69,
+"t": 5255.82,
 "tipo": "frase",
 "q": "Se ha convertido en mi mejor amiga.",
 "a": "She has become my best friend.",
-"r": 5267.29
+"r": 5265.42
 },
 {
-"t": 5271.78,
+"t": 5269.92,
 "tipo": "aviso",
 "tit": "Ronda rápida: ¿qué verbo es?"
 },
 {
-"t": 5276.79,
+"t": 5274.92,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «became»?",
 "a": "become · convertirse en",
-"r": 5282.32
+"r": 5280.45
 },
 {
-"t": 5285.57,
+"t": 5283.7,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «sang»?",
 "a": "sing · cantar",
-"r": 5291.09
+"r": 5289.22
 },
 {
-"t": 5293.83,
+"t": 5291.97,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «ran»?",
 "a": "run · correr",
-"r": 5299.29
+"r": 5297.42
 },
 {
-"t": 5301.95,
+"t": 5300.09,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «came»?",
 "a": "come · venir",
-"r": 5307.38
+"r": 5305.52
 },
 {
-"t": 5310.08,
+"t": 5308.22,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «began»?",
 "a": "begin · empezar",
-"r": 5315.56
+"r": 5313.69
 },
 {
-"t": 5318.46,
+"t": 5316.59,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «sank»?",
 "a": "sink · hundir(se)",
-"r": 5323.93
+"r": 5322.07
 },
 {
-"t": 5326.74,
+"t": 5324.87,
 "tipo": "aviso",
 "tit": "Repaso de sesiones anteriores"
 },
 {
-"t": 5329.46,
+"t": 5327.59,
 "tipo": "pregunta",
 "q": "Las tres formas de «pagar»",
 "a": "pay · paid · paid",
-"r": 5336.22
+"r": 5334.35
 },
 {
-"t": 5340.89,
+"t": 5339.02,
 "tipo": "frase",
 "q": "Nos sentamos en la primera fila.",
 "a": "We sat in the front row.",
-"r": 5349.98
+"r": 5348.12
 },
 {
-"t": 5354.05,
+"t": 5352.18,
 "tipo": "pregunta",
 "q": "Participio de «mantener / guardar»",
 "a": "kept",
-"r": 5359.98
+"r": 5358.11
 },
 {
-"t": 5362.1,
+"t": 5360.23,
 "tipo": "frase",
 "q": "¿Has conocido a mi hermana?",
 "a": "Have you met my sister?",
-"r": 5371.28
+"r": 5369.42
 },
 {
-"t": 5375.17,
+"t": 5373.31,
 "tipo": "pregunta",
 "q": "Las tres formas de «apostar»",
 "a": "bet · bet · bet",
-"r": 5382.07
+"r": 5380.21
 },
 {
-"t": 5386.23,
+"t": 5384.36,
 "tipo": "frase",
 "q": "Conseguí un trabajo nuevo en marzo.",
 "a": "I got a new job in March.",
-"r": 5395.49
+"r": 5393.62
 },
 {
-"t": 5399.85,
+"t": 5397.98,
 "tipo": "pregunta",
 "q": "Participio de «golpear»",
 "a": "hit",
-"r": 5405.14
+"r": 5403.27
 },
 {
-"t": 5407.1,
+"t": 5405.24,
 "tipo": "frase",
 "q": "¿Alguna vez te has puesto de pie en una silla para cambiar una bombilla?",
 "a": "Have you ever stood on a chair to change a light bulb?",
-"r": 5418.37
+"r": 5416.51
 },
 {
-"t": 5423.44,
+"t": 5421.57,
 "tipo": "aviso",
 "tit": "Una historia"
 },
 {
-"t": 5428.92,
+"t": 5427.05,
 "tipo": "historia",
 "q": "Last summer my friends came to the beach with me.",
 "a": "El verano pasado mis amigos vinieron a la playa conmigo."
 },
 {
-"t": 5437.21,
+"t": 5435.34,
 "tipo": "historia",
 "q": "Every morning we ran by the sea and swam.",
 "a": "Todas las mañanas corríamos junto al mar y nadábamos."
 },
 {
-"t": 5445.43,
+"t": 5443.56,
 "tipo": "historia",
 "q": "In the evening we drank cold beer, and my friend sang old songs.",
 "a": "Por la tarde bebíamos cerveza fría, y mi amigo cantaba canciones antiguas."
 },
 {
-"t": 5456.49,
+"t": 5454.62,
 "tipo": "historia",
 "q": "One night the phone rang. It was my boss.",
 "a": "Una noche sonó el teléfono. Era mi jefe."
 },
 {
-"t": 5465.52,
+"t": 5463.66,
 "tipo": "historia",
 "q": "I didn't answer. The holiday had just begun!",
 "a": "No contesté. ¡Las vacaciones acababan de empezar!"
 },
 {
-"t": 5475.22,
+"t": 5473.36,
 "tipo": "historia_entera",
 "lineas": [
 "Last summer my friends came to the beach with me.",
@@ -3492,19 +3492,19 @@
 ]
 },
 {
-"t": 5504.34,
+"t": 5502.47,
 "tipo": "titulo",
 "tit": "Sesión 7 de 9",
 "sub": "Ew, own y ore, orn"
 },
 {
-"t": 5507.72,
+"t": 5505.86,
 "tipo": "truco",
 "tit": "Ew, own y ore, orn",
 "txt": "Séptima familia: las tres formas son distintas, pero con un patrón claro. El pasado se escribe con ew, y el participio acaba en own: know, knew, known. grow, grew, grown. throw, threw, thrown. Dos se salen un poco: draw, drew, drawn, y show, que tiene el pasado regular, showed. Y dos que riman entre sí: wear, wore, worn. swear, swore, sworn."
 },
 {
-"t": 5535.19,
+"t": 5533.32,
 "tipo": "nuevo",
 "es": "saber / conocer",
 "en": "know · knew · known",
@@ -3513,7 +3513,7 @@
 "nota": "La ka no se pronuncia: know, knew, known."
 },
 {
-"t": 5552.25,
+"t": 5550.38,
 "tipo": "nuevo",
 "es": "crecer",
 "en": "grow · grew · grown",
@@ -3522,14 +3522,14 @@
 "nota": ""
 },
 {
-"t": 5565.21,
+"t": 5563.34,
 "tipo": "pregunta",
 "q": "Las tres formas de «saber / conocer»",
 "a": "know · knew · known",
-"r": 5572.65
+"r": 5570.78
 },
 {
-"t": 5577.29,
+"t": 5575.42,
 "tipo": "nuevo",
 "es": "lanzar / tirar",
 "en": "throw · threw · thrown",
@@ -3538,14 +3538,14 @@
 "nota": ""
 },
 {
-"t": 5590.81,
+"t": 5588.94,
 "tipo": "pregunta",
 "q": "Las tres formas de «crecer»",
 "a": "grow · grew · grown",
-"r": 5597.62
+"r": 5595.76
 },
 {
-"t": 5602.26,
+"t": 5600.39,
 "tipo": "nuevo",
 "es": "soplar",
 "en": "blow · blew · blown",
@@ -3554,21 +3554,21 @@
 "nota": ""
 },
 {
-"t": 5615.56,
+"t": 5613.69,
 "tipo": "pregunta",
 "q": "Participio de «saber / conocer»",
 "a": "known",
-"r": 5621.36
+"r": 5619.49
 },
 {
-"t": 5623.49,
+"t": 5621.62,
 "tipo": "pregunta",
 "q": "Las tres formas de «lanzar / tirar»",
 "a": "throw · threw · thrown",
-"r": 5630.98
+"r": 5629.11
 },
 {
-"t": 5635.48,
+"t": 5633.61,
 "tipo": "nuevo",
 "es": "volar",
 "en": "fly · flew · flown",
@@ -3577,21 +3577,21 @@
 "nota": ""
 },
 {
-"t": 5649.04,
+"t": 5647.18,
 "tipo": "pregunta",
 "q": "Pasado de «crecer»",
 "a": "grew",
-"r": 5654.05
+"r": 5652.18
 },
 {
-"t": 5656.1,
+"t": 5654.23,
 "tipo": "pregunta",
 "q": "Las tres formas de «soplar»",
 "a": "blow · blew · blown",
-"r": 5662.99
+"r": 5661.12
 },
 {
-"t": 5667.65,
+"t": 5665.79,
 "tipo": "nuevo",
 "es": "dibujar",
 "en": "draw · drew · drawn",
@@ -3600,21 +3600,21 @@
 "nota": ""
 },
 {
-"t": 5681.15,
+"t": 5679.28,
 "tipo": "pregunta",
 "q": "Participio de «lanzar / tirar»",
 "a": "thrown",
-"r": 5686.98
+"r": 5685.11
 },
 {
-"t": 5689.1,
+"t": 5687.23,
 "tipo": "pregunta",
 "q": "Las tres formas de «volar»",
 "a": "fly · flew · flown",
-"r": 5695.85
+"r": 5693.98
 },
 {
-"t": 5700.5,
+"t": 5698.64,
 "tipo": "nuevo",
 "es": "mostrar",
 "en": "show · showed · shown / showed",
@@ -3623,28 +3623,28 @@
 "nota": "El pasado es regular, showed; el participio es shown."
 },
 {
-"t": 5719.99,
+"t": 5718.12,
 "tipo": "frase",
 "q": "Sabía la respuesta.",
 "a": "I knew the answer.",
-"r": 5728.52
+"r": 5726.66
 },
 {
-"t": 5732.35,
+"t": 5730.49,
 "tipo": "pregunta",
 "q": "Pasado de «soplar»",
 "a": "blew",
-"r": 5737.37
+"r": 5735.51
 },
 {
-"t": 5739.47,
+"t": 5737.6,
 "tipo": "pregunta",
 "q": "Las tres formas de «dibujar»",
 "a": "draw · drew · drawn",
-"r": 5746.38
+"r": 5744.51
 },
 {
-"t": 5751.21,
+"t": 5749.35,
 "tipo": "nuevo",
 "es": "llevar puesto",
 "en": "wear · wore · worn",
@@ -3653,28 +3653,28 @@
 "nota": ""
 },
 {
-"t": 5764.5,
+"t": 5762.63,
 "tipo": "frase",
 "q": "Crecí en Madrid.",
 "a": "I grew up in Madrid.",
-"r": 5772.69
+"r": 5770.82
 },
 {
-"t": 5776.68,
+"t": 5774.82,
 "tipo": "pregunta",
 "q": "Participio de «volar»",
 "a": "flown",
-"r": 5781.79
+"r": 5779.93
 },
 {
-"t": 5783.98,
+"t": 5782.11,
 "tipo": "pregunta",
 "q": "Las tres formas de «mostrar»",
 "a": "show · showed · shown / showed",
-"r": 5790.93
+"r": 5789.06
 },
 {
-"t": 5796.34,
+"t": 5794.48,
 "tipo": "nuevo",
 "es": "jurar",
 "en": "swear · swore · sworn",
@@ -3683,314 +3683,314 @@
 "nota": ""
 },
 {
-"t": 5809.43,
+"t": 5807.57,
 "tipo": "frase",
 "q": "Le lanzó la pelota al perro.",
 "a": "He threw the ball to the dog.",
-"r": 5818.29
+"r": 5816.42
 },
 {
-"t": 5822.47,
+"t": 5820.6,
 "tipo": "pregunta",
 "q": "Pasado de «dibujar»",
 "a": "drew",
-"r": 5827.61
+"r": 5825.75
 },
 {
-"t": 5829.69,
+"t": 5827.82,
 "tipo": "pregunta",
 "q": "Las tres formas de «llevar puesto»",
 "a": "wear · wore · worn",
-"r": 5836.94
+"r": 5835.07
 },
 {
-"t": 5841.38,
+"t": 5839.51,
 "tipo": "aviso",
 "tit": "Seguimos repasando"
 },
 {
-"t": 5842.86,
+"t": 5840.99,
 "tipo": "frase",
 "q": "El viento sopló toda la noche.",
 "a": "The wind blew all night.",
-"r": 5851.84
+"r": 5849.97
 },
 {
-"t": 5856.07,
+"t": 5854.2,
 "tipo": "pregunta",
 "q": "Participio de «mostrar»",
 "a": "shown / showed",
-"r": 5861.35
+"r": 5859.48
 },
 {
-"t": 5864.28,
+"t": 5862.42,
 "tipo": "pregunta",
 "q": "Las tres formas de «jurar»",
 "a": "swear · swore · sworn",
-"r": 5871.11
+"r": 5869.25
 },
 {
-"t": 5875.84,
+"t": 5873.97,
 "tipo": "frase",
 "q": "Volamos a Bangkok en noviembre.",
 "a": "We flew to Bangkok in November.",
-"r": 5884.77
+"r": 5882.9
 },
 {
-"t": 5889.39,
+"t": 5887.53,
 "tipo": "pregunta",
 "q": "Pasado de «llevar puesto»",
 "a": "wore",
-"r": 5894.97
+"r": 5893.11
 },
 {
-"t": 5897.11,
+"t": 5895.25,
 "tipo": "frase",
 "q": "El niño dibujó una casa.",
 "a": "The child drew a house.",
-"r": 5905.93
+"r": 5904.06
 },
 {
-"t": 5910.11,
+"t": 5908.24,
 "tipo": "pregunta",
 "q": "Participio de «jurar»",
 "a": "sworn",
-"r": 5915.3
+"r": 5913.43
 },
 {
-"t": 5917.5,
+"t": 5915.64,
 "tipo": "frase",
 "q": "Me enseñó sus fotos.",
 "a": "She showed me her photos.",
-"r": 5926.18
+"r": 5924.31
 },
 {
-"t": 5930.57,
+"t": 5928.7,
 "tipo": "frase",
 "q": "Llevó un vestido rojo a la boda.",
 "a": "She wore a red dress to the wedding.",
-"r": 5939.59
+"r": 5937.73
 },
 {
-"t": 5944.08,
+"t": 5942.22,
 "tipo": "frase",
 "q": "Juró decir la verdad.",
 "a": "He swore to tell the truth.",
-"r": 5952.54
+"r": 5950.68
 },
 {
-"t": 5956.75,
+"t": 5954.88,
 "tipo": "aviso",
 "tit": "Ahora, con «have»"
 },
 {
-"t": 5960.4,
+"t": 5958.53,
 "tipo": "frase",
 "q": "Ha jurado guardar el secreto.",
 "a": "She has sworn to keep the secret.",
-"r": 5969.79
+"r": 5967.92
 },
 {
-"t": 5974.34,
+"t": 5972.47,
 "tipo": "frase",
 "q": "¿Alguna vez has volado en business?",
 "a": "Have you ever flown business class?",
-"r": 5984.0
+"r": 5982.14
 },
 {
-"t": 5988.5,
+"t": 5986.63,
 "tipo": "frase",
 "q": "Te he dibujado un mapa.",
 "a": "I've drawn a map for you.",
-"r": 5997.55
+"r": 5995.68
 },
 {
-"t": 6001.61,
+"t": 5999.75,
 "tipo": "frase",
 "q": "Me ha enseñado el camino.",
 "a": "He has shown me the way.",
-"r": 6010.86
+"r": 6009.0
 },
 {
-"t": 6014.86,
+"t": 6012.99,
 "tipo": "frase",
 "q": "¿Has tirado los periódicos viejos?",
 "a": "Have you thrown away the old newspapers?",
-"r": 6024.55
+"r": 6022.68
 },
 {
-"t": 6029.29,
+"t": 6027.42,
 "tipo": "frase",
 "q": "¡Cuánto ha crecido tu hijo!",
 "a": "Your son has grown a lot!",
-"r": 6038.33
+"r": 6036.46
 },
 {
-"t": 6042.62,
+"t": 6040.75,
 "tipo": "frase",
 "q": "La conozco desde hace años.",
 "a": "I've known her for years.",
-"r": 6052.11
+"r": 6050.25
 },
 {
-"t": 6056.25,
+"t": 6054.38,
 "tipo": "frase",
 "q": "El viento ha soplado todo el día.",
 "a": "The wind has blown all day.",
-"r": 6065.78
+"r": 6063.92
 },
 {
-"t": 6070.13,
+"t": 6068.27,
 "tipo": "frase",
 "q": "Nunca he llevado corbata.",
 "a": "I've never worn a tie.",
-"r": 6079.39
+"r": 6077.53
 },
 {
-"t": 6083.51,
+"t": 6081.64,
 "tipo": "aviso",
 "tit": "Ronda rápida: ¿qué verbo es?"
 },
 {
-"t": 6088.51,
+"t": 6086.65,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «threw»?",
 "a": "throw · lanzar / tirar",
-"r": 6093.89
+"r": 6092.02
 },
 {
-"t": 6097.39,
+"t": 6095.53,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «blew»?",
 "a": "blow · soplar",
-"r": 6102.81
+"r": 6100.94
 },
 {
-"t": 6105.64,
+"t": 6103.77,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «wore»?",
 "a": "wear · llevar puesto",
-"r": 6111.1
+"r": 6109.23
 },
 {
-"t": 6114.25,
+"t": 6112.38,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «flew»?",
 "a": "fly · volar",
-"r": 6119.73
+"r": 6117.86
 },
 {
-"t": 6122.62,
+"t": 6120.75,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «grew»?",
 "a": "grow · crecer",
-"r": 6127.99
+"r": 6126.12
 },
 {
-"t": 6130.69,
+"t": 6128.82,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «swore»?",
 "a": "swear · jurar",
-"r": 6136.26
+"r": 6134.39
 },
 {
-"t": 6139.06,
+"t": 6137.19,
 "tipo": "aviso",
 "tit": "Repaso de sesiones anteriores"
 },
 {
-"t": 6141.78,
+"t": 6139.91,
 "tipo": "pregunta",
 "q": "Las tres formas de «leer»",
 "a": "read · read · read",
-"r": 6148.61
+"r": 6146.74
 },
 {
-"t": 6153.08,
+"t": 6151.21,
 "tipo": "frase",
 "q": "Colgué el abrigo detrás de la puerta.",
 "a": "I hung my coat behind the door.",
-"r": 6162.25
+"r": 6160.38
 },
 {
-"t": 6166.79,
+"t": 6164.93,
 "tipo": "pregunta",
 "q": "Participio de «soñar»",
 "a": "dreamt / dreamed",
-"r": 6172.01
+"r": 6170.14
 },
 {
-"t": 6175.12,
+"t": 6173.26,
 "tipo": "frase",
 "q": "¿Alguna vez has nadado en un lago?",
 "a": "Have you ever swum in a lake?",
-"r": 6184.67
+"r": 6182.8
 },
 {
-"t": 6188.81,
+"t": 6186.94,
 "tipo": "pregunta",
 "q": "Las tres formas de «dejar / abandonar»",
 "a": "quit · quit · quit",
-"r": 6196.47
+"r": 6194.61
 },
 {
-"t": 6200.98,
+"t": 6199.11,
 "tipo": "frase",
 "q": "Nos sentamos en la primera fila.",
 "a": "We sat in the front row.",
-"r": 6210.08
+"r": 6208.21
 },
 {
-"t": 6214.14,
+"t": 6212.27,
 "tipo": "pregunta",
 "q": "Participio de «empezar»",
 "a": "begun",
-"r": 6219.53
+"r": 6217.66
 },
 {
-"t": 6221.66,
+"t": 6219.79,
 "tipo": "frase",
 "q": "Hoy he bebido demasiado café.",
 "a": "I've drunk too much coffee today.",
-"r": 6231.02
+"r": 6229.15
 },
 {
-"t": 6235.61,
+"t": 6233.74,
 "tipo": "aviso",
 "tit": "Una historia"
 },
 {
-"t": 6241.09,
+"t": 6239.22,
 "tipo": "historia",
 "q": "I grew up in a small town by the sea.",
 "a": "Crecí en un pueblo pequeño junto al mar."
 },
 {
-"t": 6248.03,
+"t": 6246.17,
 "tipo": "historia",
 "q": "When I was a child, the wind blew every afternoon.",
 "a": "Cuando era niño, el viento soplaba todas las tardes."
 },
 {
-"t": 6256.91,
+"t": 6255.05,
 "tipo": "historia",
 "q": "I drew pictures of planes and threw paper planes out of the window.",
 "a": "Dibujaba aviones y tiraba aviones de papel por la ventana."
 },
 {
-"t": 6266.46,
+"t": 6264.59,
 "tipo": "historia",
 "q": "I always knew I wanted to travel.",
 "a": "Siempre supe que quería viajar."
 },
 {
-"t": 6272.71,
+"t": 6270.85,
 "tipo": "historia",
 "q": "Since then I've flown to many countries.",
 "a": "Desde entonces he volado a muchos países."
 },
 {
-"t": 6280.1,
+"t": 6278.23,
 "tipo": "historia_entera",
 "lineas": [
 "I grew up in a small town by the sea.",
@@ -4001,19 +4001,19 @@
 ]
 },
 {
-"t": 6307.27,
+"t": 6305.41,
 "tipo": "titulo",
 "tit": "Sesión 8 de 9",
 "sub": "O en el pasado, en en el participio"
 },
 {
-"t": 6311.0,
+"t": 6309.13,
 "tipo": "truco",
 "tit": "O en el pasado, en en el participio",
 "txt": "Octava familia, muy grande: el pasado lleva una o, y el participio acaba en ene. A veces el participio sale del pasado: broke, broken; spoke, spoken. Y otras veces sale del infinitivo: write, written; drive, driven; take, taken."
 },
 {
-"t": 6328.34,
+"t": 6326.47,
 "tipo": "nuevo",
 "es": "romper",
 "en": "break · broke · broken",
@@ -4022,7 +4022,7 @@
 "nota": ""
 },
 {
-"t": 6341.47,
+"t": 6339.6,
 "tipo": "nuevo",
 "es": "hablar",
 "en": "speak · spoke · spoken",
@@ -4031,14 +4031,14 @@
 "nota": ""
 },
 {
-"t": 6354.81,
+"t": 6352.94,
 "tipo": "pregunta",
 "q": "Las tres formas de «romper»",
 "a": "break · broke · broken",
-"r": 6361.81
+"r": 6359.94
 },
 {
-"t": 6366.65,
+"t": 6364.78,
 "tipo": "nuevo",
 "es": "elegir",
 "en": "choose · chose · chosen",
@@ -4047,14 +4047,14 @@
 "nota": ""
 },
 {
-"t": 6380.69,
+"t": 6378.82,
 "tipo": "pregunta",
 "q": "Las tres formas de «hablar»",
 "a": "speak · spoke · spoken",
-"r": 6387.52
+"r": 6385.65
 },
 {
-"t": 6392.34,
+"t": 6390.48,
 "tipo": "nuevo",
 "es": "robar",
 "en": "steal · stole · stolen",
@@ -4063,21 +4063,21 @@
 "nota": ""
 },
 {
-"t": 6405.97,
+"t": 6404.1,
 "tipo": "pregunta",
 "q": "Participio de «romper»",
 "a": "broken",
-"r": 6411.27
+"r": 6409.4
 },
 {
-"t": 6413.4,
+"t": 6411.53,
 "tipo": "pregunta",
 "q": "Las tres formas de «elegir»",
 "a": "choose · chose · chosen",
-"r": 6420.26
+"r": 6418.4
 },
 {
-"t": 6425.38,
+"t": 6423.52,
 "tipo": "nuevo",
 "es": "congelar",
 "en": "freeze · froze · frozen",
@@ -4086,21 +4086,21 @@
 "nota": ""
 },
 {
-"t": 6439.2,
+"t": 6437.34,
 "tipo": "pregunta",
 "q": "Pasado de «hablar»",
 "a": "spoke",
-"r": 6444.24
+"r": 6442.37
 },
 {
-"t": 6446.42,
+"t": 6444.55,
 "tipo": "pregunta",
 "q": "Las tres formas de «robar»",
 "a": "steal · stole · stolen",
-"r": 6453.31
+"r": 6451.44
 },
 {
-"t": 6458.15,
+"t": 6456.29,
 "tipo": "nuevo",
 "es": "despertar(se)",
 "en": "wake · woke · woken",
@@ -4109,21 +4109,21 @@
 "nota": ""
 },
 {
-"t": 6471.51,
+"t": 6469.65,
 "tipo": "pregunta",
 "q": "Participio de «elegir»",
 "a": "chosen",
-"r": 6476.76
+"r": 6474.89
 },
 {
-"t": 6478.95,
+"t": 6477.08,
 "tipo": "pregunta",
 "q": "Las tres formas de «congelar»",
 "a": "freeze · froze · frozen",
-"r": 6485.88
+"r": 6484.01
 },
 {
-"t": 6490.76,
+"t": 6488.89,
 "tipo": "nuevo",
 "es": "olvidar",
 "en": "forget · forgot · forgotten",
@@ -4132,28 +4132,28 @@
 "nota": ""
 },
 {
-"t": 6504.43,
+"t": 6502.56,
 "tipo": "frase",
 "q": "Rompí un vaso.",
 "a": "I broke a glass.",
-"r": 6512.75
+"r": 6510.89
 },
 {
-"t": 6516.65,
+"t": 6514.78,
 "tipo": "pregunta",
 "q": "Pasado de «robar»",
 "a": "stole",
-"r": 6521.72
+"r": 6519.86
 },
 {
-"t": 6523.84,
+"t": 6521.98,
 "tipo": "pregunta",
 "q": "Las tres formas de «despertar(se)»",
 "a": "wake · woke · woken",
-"r": 6530.86
+"r": 6528.99
 },
 {
-"t": 6535.65,
+"t": 6533.78,
 "tipo": "nuevo",
 "es": "escribir",
 "en": "write · wrote · written",
@@ -4162,28 +4162,28 @@
 "nota": ""
 },
 {
-"t": 6549.43,
+"t": 6547.56,
 "tipo": "frase",
 "q": "Hablé con el encargado.",
 "a": "I spoke to the manager.",
-"r": 6557.93
+"r": 6556.06
 },
 {
-"t": 6561.92,
+"t": 6560.05,
 "tipo": "pregunta",
 "q": "Participio de «congelar»",
 "a": "frozen",
-"r": 6567.19
+"r": 6565.32
 },
 {
-"t": 6569.44,
+"t": 6567.57,
 "tipo": "pregunta",
 "q": "Las tres formas de «olvidar»",
 "a": "forget · forgot · forgotten",
-"r": 6576.42
+"r": 6574.55
 },
 {
-"t": 6581.43,
+"t": 6579.56,
 "tipo": "nuevo",
 "es": "conducir",
 "en": "drive · drove · driven",
@@ -4192,28 +4192,28 @@
 "nota": ""
 },
 {
-"t": 6594.59,
+"t": 6592.72,
 "tipo": "frase",
 "q": "Elegimos el sofá azul.",
 "a": "We chose the blue sofa.",
-"r": 6603.25
+"r": 6601.38
 },
 {
-"t": 6607.44,
+"t": 6605.58,
 "tipo": "pregunta",
 "q": "Pasado de «despertar(se)»",
 "a": "woke",
-"r": 6612.63
+"r": 6610.77
 },
 {
-"t": 6614.74,
+"t": 6612.88,
 "tipo": "pregunta",
 "q": "Las tres formas de «escribir»",
 "a": "write · wrote · written",
-"r": 6621.77
+"r": 6619.91
 },
 {
-"t": 6626.48,
+"t": 6624.62,
 "tipo": "nuevo",
 "es": "montar (bici/caballo)",
 "en": "ride · rode · ridden",
@@ -4222,28 +4222,28 @@
 "nota": ""
 },
 {
-"t": 6639.89,
+"t": 6638.02,
 "tipo": "frase",
 "q": "Alguien me robó la bici.",
 "a": "Someone stole my bike.",
-"r": 6648.54
+"r": 6646.67
 },
 {
-"t": 6652.72,
+"t": 6650.85,
 "tipo": "pregunta",
 "q": "Participio de «olvidar»",
 "a": "forgotten",
-"r": 6657.96
+"r": 6656.09
 },
 {
-"t": 6660.2,
+"t": 6658.33,
 "tipo": "pregunta",
 "q": "Las tres formas de «conducir»",
 "a": "drive · drove · driven",
-"r": 6667.2
+"r": 6665.33
 },
 {
-"t": 6671.91,
+"t": 6670.04,
 "tipo": "nuevo",
 "es": "elevarse / subir",
 "en": "rise · rose · risen",
@@ -4252,28 +4252,28 @@
 "nota": ""
 },
 {
-"t": 6685.61,
+"t": 6683.75,
 "tipo": "frase",
 "q": "El lago se congeló el invierno pasado.",
 "a": "The lake froze last winter.",
-"r": 6695.0
+"r": 6693.13
 },
 {
-"t": 6699.26,
+"t": 6697.39,
 "tipo": "pregunta",
 "q": "Pasado de «escribir»",
 "a": "wrote",
-"r": 6704.51
+"r": 6702.64
 },
 {
-"t": 6706.66,
+"t": 6704.8,
 "tipo": "pregunta",
 "q": "Las tres formas de «montar (bici/caballo)»",
 "a": "ride · rode · ridden",
-"r": 6713.52
+"r": 6711.65
 },
 {
-"t": 6718.32,
+"t": 6716.45,
 "tipo": "nuevo",
 "es": "coger / tomar / llevar",
 "en": "take · took · taken",
@@ -4282,28 +4282,28 @@
 "nota": "take y shake hacen el pasado con doble o: took, shook."
 },
 {
-"t": 6737.82,
+"t": 6735.95,
 "tipo": "frase",
 "q": "Me desperté a las seis.",
 "a": "I woke up at six.",
-"r": 6746.52
+"r": 6744.65
 },
 {
-"t": 6750.6,
+"t": 6748.73,
 "tipo": "pregunta",
 "q": "Participio de «conducir»",
 "a": "driven",
-"r": 6755.93
+"r": 6754.06
 },
 {
-"t": 6758.03,
+"t": 6756.16,
 "tipo": "pregunta",
 "q": "Las tres formas de «elevarse / subir»",
 "a": "rise · rose · risen",
-"r": 6765.78
+"r": 6763.92
 },
 {
-"t": 6770.33,
+"t": 6768.46,
 "tipo": "nuevo",
 "es": "sacudir / agitar",
 "en": "shake · shook · shaken",
@@ -4312,342 +4312,342 @@
 "nota": ""
 },
 {
-"t": 6784.1,
+"t": 6782.23,
 "tipo": "frase",
 "q": "Se me olvidó el paraguas.",
 "a": "I forgot my umbrella.",
-"r": 6792.87
+"r": 6791.0
 },
 {
-"t": 6796.9,
+"t": 6795.04,
 "tipo": "pregunta",
 "q": "Pasado de «montar (bici/caballo)»",
 "a": "rode",
-"r": 6801.97
+"r": 6800.1
 },
 {
-"t": 6804.16,
+"t": 6802.29,
 "tipo": "pregunta",
 "q": "Las tres formas de «coger / tomar / llevar»",
 "a": "take · took · taken",
-"r": 6812.23
+"r": 6810.36
 },
 {
-"t": 6816.81,
+"t": 6814.95,
 "tipo": "aviso",
 "tit": "Seguimos repasando"
 },
 {
-"t": 6818.29,
+"t": 6816.42,
 "tipo": "frase",
 "q": "Escribí un correo a mi jefe.",
 "a": "I wrote an email to my boss.",
-"r": 6827.24
+"r": 6825.37
 },
 {
-"t": 6831.8,
+"t": 6829.93,
 "tipo": "pregunta",
 "q": "Participio de «elevarse / subir»",
 "a": "risen",
-"r": 6837.86
+"r": 6835.99
 },
 {
-"t": 6839.99,
+"t": 6838.12,
 "tipo": "pregunta",
 "q": "Las tres formas de «sacudir / agitar»",
 "a": "shake · shook · shaken",
-"r": 6847.69
+"r": 6845.82
 },
 {
-"t": 6852.37,
+"t": 6850.51,
 "tipo": "frase",
 "q": "Condujimos hasta Granada.",
 "a": "We drove to Granada.",
-"r": 6861.15
+"r": 6859.28
 },
 {
-"t": 6865.21,
+"t": 6863.34,
 "tipo": "pregunta",
 "q": "Pasado de «coger / tomar / llevar»",
 "a": "took",
-"r": 6871.5
+"r": 6869.63
 },
 {
-"t": 6873.51,
+"t": 6871.65,
 "tipo": "frase",
 "q": "Monté a caballo en la playa.",
 "a": "I rode a horse on the beach.",
-"r": 6882.37
+"r": 6880.51
 },
 {
-"t": 6886.63,
+"t": 6884.76,
 "tipo": "pregunta",
 "q": "Participio de «sacudir / agitar»",
 "a": "shaken",
-"r": 6892.67
+"r": 6890.8
 },
 {
-"t": 6894.88,
+"t": 6893.01,
 "tipo": "frase",
 "q": "Los precios subieron el año pasado.",
 "a": "Prices rose last year.",
-"r": 6904.15
+"r": 6902.29
 },
 {
-"t": 6908.46,
+"t": 6906.6,
 "tipo": "frase",
 "q": "Cogimos un taxi al aeropuerto.",
 "a": "We took a taxi to the airport.",
-"r": 6917.62
+"r": 6915.76
 },
 {
-"t": 6922.2,
+"t": 6920.33,
 "tipo": "frase",
 "q": "Me estrechó la mano.",
 "a": "He shook my hand.",
-"r": 6930.62
+"r": 6928.75
 },
 {
-"t": 6934.56,
+"t": 6932.7,
 "tipo": "aviso",
 "tit": "Ahora, con «have»"
 },
 {
-"t": 6938.21,
+"t": 6936.34,
 "tipo": "frase",
 "q": "¿Alguna vez has montado a caballo?",
 "a": "Have you ever ridden a horse?",
-"r": 6947.79
+"r": 6945.92
 },
 {
-"t": 6951.97,
+"t": 6950.1,
 "tipo": "frase",
 "q": "He congelado el resto de la sopa.",
 "a": "I've frozen the rest of the soup.",
-"r": 6961.51
+"r": 6959.64
 },
 {
-"t": 6965.93,
+"t": 6964.06,
 "tipo": "frase",
 "q": "¿Alguna vez has conducido en Inglaterra?",
 "a": "Have you ever driven in England?",
-"r": 6975.83
+"r": 6973.96
 },
 {
-"t": 6979.96,
+"t": 6978.09,
 "tipo": "frase",
 "q": "He olvidado su nombre.",
 "a": "I've forgotten her name.",
-"r": 6988.97
+"r": 6987.11
 },
 {
-"t": 6992.95,
+"t": 6991.08,
 "tipo": "frase",
 "q": "¿Has agitado la botella?",
 "a": "Have you shaken the bottle?",
-"r": 7002.0
+"r": 7000.13
 },
 {
-"t": 7005.83,
+"t": 7003.96,
 "tipo": "frase",
 "q": "¿Has elegido restaurante?",
 "a": "Have you chosen a restaurant?",
-"r": 7015.07
+"r": 7013.2
 },
 {
-"t": 7019.22,
+"t": 7017.36,
 "tipo": "frase",
 "q": "¿Te has tomado la medicina?",
 "a": "Have you taken your medicine?",
-"r": 7028.34
+"r": 7026.47
 },
 {
-"t": 7032.36,
+"t": 7030.49,
 "tipo": "frase",
 "q": "¿Has hablado con ella?",
 "a": "Have you spoken to her?",
-"r": 7041.24
+"r": 7039.37
 },
 {
-"t": 7045.07,
+"t": 7043.21,
 "tipo": "frase",
 "q": "¡Me han robado la cartera!",
 "a": "They have stolen my wallet!",
-"r": 7054.13
+"r": 7052.26
 },
 {
-"t": 7058.45,
+"t": 7056.59,
 "tipo": "frase",
 "q": "¿Quién ha roto la ventana?",
 "a": "Who has broken the window?",
-"r": 7067.51
+"r": 7065.64
 },
 {
-"t": 7071.66,
+"t": 7069.79,
 "tipo": "frase",
 "q": "Los precios han vuelto a subir.",
 "a": "Prices have risen again.",
-"r": 7081.08
+"r": 7079.22
 },
 {
-"t": 7085.25,
+"t": 7083.38,
 "tipo": "frase",
 "q": "¿Se ha despertado el bebé?",
 "a": "Has the baby woken up?",
-"r": 7094.32
+"r": 7092.45
 },
 {
-"t": 7098.32,
+"t": 7096.46,
 "tipo": "frase",
 "q": "Ha escrito tres libros.",
 "a": "She has written three books.",
-"r": 7107.59
+"r": 7105.72
 },
 {
-"t": 7111.97,
+"t": 7110.1,
 "tipo": "aviso",
 "tit": "Ronda rápida: ¿qué verbo es?"
 },
 {
-"t": 7116.97,
+"t": 7115.1,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «broke»?",
 "a": "break · romper",
-"r": 7122.4
+"r": 7120.53
 },
 {
-"t": 7125.23,
+"t": 7123.37,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «woke»?",
 "a": "wake · despertar(se)",
-"r": 7130.66
+"r": 7128.8
 },
 {
-"t": 7133.69,
+"t": 7131.82,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «rose»?",
 "a": "rise · elevarse / subir",
-"r": 7139.27
+"r": 7137.4
 },
 {
-"t": 7142.91,
+"t": 7141.05,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «took»?",
 "a": "take · coger / tomar / llevar",
-"r": 7148.24
+"r": 7146.38
 },
 {
-"t": 7152.24,
+"t": 7150.37,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «shook»?",
 "a": "shake · sacudir / agitar",
-"r": 7157.63
+"r": 7155.77
 },
 {
-"t": 7161.35,
+"t": 7159.48,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «drove»?",
 "a": "drive · conducir",
-"r": 7166.86
+"r": 7164.99
 },
 {
-"t": 7169.88,
+"t": 7168.01,
 "tipo": "aviso",
 "tit": "Repaso de sesiones anteriores"
 },
 {
-"t": 7172.6,
+"t": 7170.73,
 "tipo": "pregunta",
 "q": "Las tres formas de «correr»",
 "a": "run · ran · run",
-"r": 7179.43
+"r": 7177.56
 },
 {
-"t": 7184.0,
+"t": 7182.13,
 "tipo": "frase",
 "q": "La película empezó a las ocho.",
 "a": "The film began at eight.",
-"r": 7193.0
+"r": 7191.13
 },
 {
-"t": 7197.06,
+"t": 7195.19,
 "tipo": "pregunta",
 "q": "Participio de «hacer / fabricar»",
 "a": "made",
-"r": 7202.93
+"r": 7201.06
 },
 {
-"t": 7205.09,
+"t": 7203.22,
 "tipo": "frase",
 "q": "Lo he dicho muchas veces.",
 "a": "I've said it many times.",
-"r": 7214.43
+"r": 7212.56
 },
 {
-"t": 7218.71,
+"t": 7216.85,
 "tipo": "pregunta",
 "q": "Las tres formas de «cantar»",
 "a": "sing · sang · sung",
-"r": 7225.57
+"r": 7223.71
 },
 {
-"t": 7230.16,
+"t": 7228.29,
 "tipo": "frase",
 "q": "Me enseñó sus fotos.",
 "a": "She showed me her photos.",
-"r": 7238.83
+"r": 7236.96
 },
 {
-"t": 7243.22,
+"t": 7241.36,
 "tipo": "pregunta",
 "q": "Participio de «conocer / quedar (con alguien)»",
 "a": "met",
-"r": 7249.01
+"r": 7247.14
 },
 {
-"t": 7251.09,
+"t": 7249.22,
 "tipo": "frase",
 "q": "Mis amigos han venido a verme.",
 "a": "My friends have come to see me.",
-"r": 7260.54
+"r": 7258.67
 },
 {
-"t": 7264.91,
+"t": 7263.05,
 "tipo": "aviso",
 "tit": "Una historia"
 },
 {
-"t": 7270.4,
+"t": 7268.53,
 "tipo": "historia",
 "q": "Yesterday I woke up late and forgot my phone.",
 "a": "Ayer me desperté tarde y se me olvidó el móvil."
 },
 {
-"t": 7278.39,
+"t": 7276.52,
 "tipo": "historia",
 "q": "I took a taxi to the office, but it broke down.",
 "a": "Cogí un taxi a la oficina, pero se averió."
 },
 {
-"t": 7286.49,
+"t": 7284.63,
 "tipo": "historia",
 "q": "So I rode a hire bike the rest of the way.",
 "a": "Así que hice el resto del camino en una bici de alquiler."
 },
 {
-"t": 7294.61,
+"t": 7292.75,
 "tipo": "historia",
 "q": "When I arrived, my boss spoke to me and shook my hand.",
 "a": "Cuando llegué, mi jefe habló conmigo y me estrechó la mano."
 },
 {
-"t": 7303.56,
+"t": 7301.69,
 "tipo": "historia",
 "q": "He had chosen me for a new project!",
 "a": "¡Me había elegido para un proyecto nuevo!"
 },
 {
-"t": 7310.39,
+"t": 7308.53,
 "tipo": "historia_entera",
 "lineas": [
 "Yesterday I woke up late and forgot my phone.",
@@ -4658,19 +4658,19 @@
 ]
 },
 {
-"t": 7337.88,
+"t": 7336.01,
 "tipo": "titulo",
 "tit": "Sesión 9 de 9",
 "sub": "Más en, y los raros"
 },
 {
-"t": 7341.32,
+"t": 7339.45,
 "tipo": "truco",
 "tit": "Más en, y los raros",
 "txt": "Última familia. Primero, más participios que acaban en ene: eat, ate, eaten. fall, fell, fallen. give, gave, given. see, saw, seen. Y al final, los tres más raros y más importantes, que no siguen ningún patrón: be, do y go. Esos hay que saberlos de memoria, y los vas a usar todos los días."
 },
 {
-"t": 7364.44,
+"t": 7362.57,
 "tipo": "nuevo",
 "es": "comer",
 "en": "eat · ate · eaten",
@@ -4679,7 +4679,7 @@
 "nota": ""
 },
 {
-"t": 7377.0,
+"t": 7375.13,
 "tipo": "nuevo",
 "es": "caer",
 "en": "fall · fell · fallen",
@@ -4688,14 +4688,14 @@
 "nota": ""
 },
 {
-"t": 7389.52,
+"t": 7387.65,
 "tipo": "pregunta",
 "q": "Las tres formas de «comer»",
 "a": "eat · ate · eaten",
-"r": 7396.3
+"r": 7394.43
 },
 {
-"t": 7400.79,
+"t": 7398.92,
 "tipo": "nuevo",
 "es": "dar",
 "en": "give · gave · given",
@@ -4704,14 +4704,14 @@
 "nota": ""
 },
 {
-"t": 7413.62,
+"t": 7411.75,
 "tipo": "pregunta",
 "q": "Las tres formas de «caer»",
 "a": "fall · fell · fallen",
-"r": 7420.38
+"r": 7418.52
 },
 {
-"t": 7424.93,
+"t": 7423.06,
 "tipo": "nuevo",
 "es": "perdonar",
 "en": "forgive · forgave · forgiven",
@@ -4720,21 +4720,21 @@
 "nota": ""
 },
 {
-"t": 7438.1,
+"t": 7436.24,
 "tipo": "pregunta",
 "q": "Participio de «comer»",
 "a": "eaten",
-"r": 7443.27
+"r": 7441.4
 },
 {
-"t": 7445.38,
+"t": 7443.51,
 "tipo": "pregunta",
 "q": "Las tres formas de «dar»",
 "a": "give · gave · given",
-"r": 7452.06
+"r": 7450.19
 },
 {
-"t": 7456.82,
+"t": 7454.95,
 "tipo": "nuevo",
 "es": "ver",
 "en": "see · saw · seen",
@@ -4743,21 +4743,21 @@
 "nota": ""
 },
 {
-"t": 7470.1,
+"t": 7468.23,
 "tipo": "pregunta",
 "q": "Pasado de «caer»",
 "a": "fell",
-"r": 7475.0
+"r": 7473.13
 },
 {
-"t": 7477.03,
+"t": 7475.16,
 "tipo": "pregunta",
 "q": "Las tres formas de «perdonar»",
 "a": "forgive · forgave · forgiven",
-"r": 7483.93
+"r": 7482.06
 },
 {
-"t": 7488.91,
+"t": 7487.04,
 "tipo": "nuevo",
 "es": "esconder",
 "en": "hide · hid · hidden",
@@ -4766,21 +4766,21 @@
 "nota": ""
 },
 {
-"t": 7501.13,
+"t": 7499.26,
 "tipo": "pregunta",
 "q": "Participio de «dar»",
 "a": "given",
-"r": 7506.18
+"r": 7504.32
 },
 {
-"t": 7508.23,
+"t": 7506.36,
 "tipo": "pregunta",
 "q": "Las tres formas de «ver»",
 "a": "see · saw · seen",
-"r": 7514.88
+"r": 7513.01
 },
 {
-"t": 7519.59,
+"t": 7517.73,
 "tipo": "nuevo",
 "es": "morder",
 "en": "bite · bit · bitten",
@@ -4789,28 +4789,28 @@
 "nota": ""
 },
 {
-"t": 7531.86,
+"t": 7529.99,
 "tipo": "frase",
 "q": "Comimos pescado.",
 "a": "We ate fish for lunch.",
-"r": 7539.98
+"r": 7538.12
 },
 {
-"t": 7544.16,
+"t": 7542.29,
 "tipo": "pregunta",
 "q": "Pasado de «perdonar»",
 "a": "forgave",
-"r": 7549.28
+"r": 7547.41
 },
 {
-"t": 7551.6,
+"t": 7549.73,
 "tipo": "pregunta",
 "q": "Las tres formas de «esconder»",
 "a": "hide · hid · hidden",
-"r": 7558.62
+"r": 7556.76
 },
 {
-"t": 7562.86,
+"t": 7560.99,
 "tipo": "nuevo",
 "es": "golpear / vencer",
 "en": "beat · beat · beaten",
@@ -4819,28 +4819,28 @@
 "nota": ""
 },
 {
-"t": 7577.23,
+"t": 7575.36,
 "tipo": "frase",
 "q": "Se cayó de la bici.",
 "a": "She fell off her bike.",
-"r": 7585.64
+"r": 7583.77
 },
 {
-"t": 7589.62,
+"t": 7587.75,
 "tipo": "pregunta",
 "q": "Participio de «ver»",
 "a": "seen",
-"r": 7594.62
+"r": 7592.75
 },
 {
-"t": 7596.76,
+"t": 7594.89,
 "tipo": "pregunta",
 "q": "Las tres formas de «morder»",
 "a": "bite · bit · bitten",
-"r": 7603.61
+"r": 7601.74
 },
 {
-"t": 7607.84,
+"t": 7605.97,
 "tipo": "nuevo",
 "es": "tumbarse / yacer",
 "en": "lie · lay · lain",
@@ -4849,28 +4849,28 @@
 "nota": "Cuidado: el pasado de lie es lay, igual que el presente de lay, poner. Y lie, cuando significa mentir, es regular: lied."
 },
 {
-"t": 7633.28,
+"t": 7631.42,
 "tipo": "frase",
 "q": "Me dio un regalo.",
 "a": "He gave me a present.",
-"r": 7641.69
+"r": 7639.82
 },
 {
-"t": 7645.62,
+"t": 7643.76,
 "tipo": "pregunta",
 "q": "Pasado de «esconder»",
 "a": "hid",
-"r": 7650.85
+"r": 7648.98
 },
 {
-"t": 7652.81,
+"t": 7650.94,
 "tipo": "pregunta",
 "q": "Las tres formas de «golpear / vencer»",
 "a": "beat · beat · beaten",
-"r": 7660.42
+"r": 7658.56
 },
 {
-"t": 7664.96,
+"t": 7663.09,
 "tipo": "nuevo",
 "es": "ser / estar",
 "en": "be · was / were · been",
@@ -4879,28 +4879,28 @@
 "nota": "be tiene dos pasados: was, para I, he, she, it; y were, para you, we, they."
 },
 {
-"t": 7687.84,
+"t": 7685.97,
 "tipo": "frase",
 "q": "Ella lo perdonó.",
 "a": "She forgave him.",
-"r": 7696.05
+"r": 7694.18
 },
 {
-"t": 7699.78,
+"t": 7697.91,
 "tipo": "pregunta",
 "q": "Participio de «morder»",
 "a": "bitten",
-"r": 7704.99
+"r": 7703.12
 },
 {
-"t": 7707.06,
+"t": 7705.19,
 "tipo": "pregunta",
 "q": "Las tres formas de «tumbarse / yacer»",
 "a": "lie · lay · lain",
-"r": 7714.76
+"r": 7712.9
 },
 {
-"t": 7719.4,
+"t": 7717.53,
 "tipo": "nuevo",
 "es": "hacer",
 "en": "do · did · done",
@@ -4909,28 +4909,28 @@
 "nota": ""
 },
 {
-"t": 7731.32,
+"t": 7729.46,
 "tipo": "frase",
 "q": "Anoche vi una buena película.",
 "a": "I saw a good film last night.",
-"r": 7740.29
+"r": 7738.43
 },
 {
-"t": 7744.76,
+"t": 7742.89,
 "tipo": "pregunta",
 "q": "Pasado de «golpear / vencer»",
 "a": "beat",
-"r": 7750.48
+"r": 7748.62
 },
 {
-"t": 7752.52,
+"t": 7750.65,
 "tipo": "pregunta",
 "q": "Las tres formas de «ser / estar»",
 "a": "be · was / were · been",
-"r": 7759.9
+"r": 7758.04
 },
 {
-"t": 7764.81,
+"t": 7762.94,
 "tipo": "nuevo",
 "es": "ir",
 "en": "go · went · gone",
@@ -4939,335 +4939,335 @@
 "nota": "gone y been: she has gone, se ha ido y no ha vuelto; she has been, ha ido y ya ha vuelto."
 },
 {
-"t": 7783.61,
+"t": 7781.74,
 "tipo": "frase",
 "q": "El gato se escondió debajo de la cama.",
 "a": "The cat hid under the bed.",
-"r": 7792.94
+"r": 7791.07
 },
 {
-"t": 7797.03,
+"t": 7795.16,
 "tipo": "pregunta",
 "q": "Participio de «tumbarse / yacer»",
 "a": "lain",
-"r": 7802.97
+"r": 7801.11
 },
 {
-"t": 7805.12,
+"t": 7803.26,
 "tipo": "pregunta",
 "q": "Las tres formas de «hacer»",
 "a": "do · did · done",
-"r": 7811.93
+"r": 7810.07
 },
 {
-"t": 7816.14,
+"t": 7814.28,
 "tipo": "aviso",
 "tit": "Seguimos repasando"
 },
 {
-"t": 7817.62,
+"t": 7815.76,
 "tipo": "frase",
 "q": "Un perro me mordió la pierna.",
 "a": "A dog bit my leg.",
-"r": 7826.55
+"r": 7824.68
 },
 {
-"t": 7830.53,
+"t": 7828.66,
 "tipo": "pregunta",
 "q": "Pasado de «ser / estar»",
 "a": "was / were",
-"r": 7836.07
+"r": 7834.2
 },
 {
-"t": 7838.79,
+"t": 7836.92,
 "tipo": "pregunta",
 "q": "Las tres formas de «ir»",
 "a": "go · went · gone",
-"r": 7845.44
+"r": 7843.57
 },
 {
-"t": 7849.98,
+"t": 7848.12,
 "tipo": "frase",
 "q": "El Madrid venció al Barcelona dos a cero.",
 "a": "Madrid beat Barcelona two nil.",
-"r": 7859.54
+"r": 7857.67
 },
 {
-"t": 7864.35,
+"t": 7862.49,
 "tipo": "pregunta",
 "q": "Participio de «hacer»",
 "a": "done",
-"r": 7869.51
+"r": 7867.64
 },
 {
-"t": 7871.52,
+"t": 7869.66,
 "tipo": "frase",
 "q": "Me tumbé en el sofá después de comer.",
 "a": "I lay down on the sofa after lunch.",
-"r": 7880.73
+"r": 7878.86
 },
 {
-"t": 7885.53,
+"t": 7883.67,
 "tipo": "pregunta",
 "q": "Pasado de «ir»",
 "a": "went",
-"r": 7890.43
+"r": 7888.56
 },
 {
-"t": 7892.54,
+"t": 7890.68,
 "tipo": "frase",
 "q": "Yo estaba en casa, y ellos estaban en el trabajo.",
 "a": "I was at home, and they were at work.",
-"r": 7902.64
+"r": 7900.77
 },
 {
-"t": 7907.5,
+"t": 7905.63,
 "tipo": "frase",
 "q": "Hice los deberes.",
 "a": "I did my homework.",
-"r": 7915.88
+"r": 7914.01
 },
 {
-"t": 7919.85,
+"t": 7917.98,
 "tipo": "frase",
 "q": "Fuimos al cine.",
 "a": "We went to the cinema.",
-"r": 7928.1
+"r": 7926.23
 },
 {
-"t": 7931.97,
+"t": 7930.1,
 "tipo": "aviso",
 "tit": "Ahora, con «have»"
 },
 {
-"t": 7935.61,
+"t": 7933.74,
 "tipo": "frase",
 "q": "Nadie le ha ganado al ajedrez.",
 "a": "Nobody has beaten him at chess.",
-"r": 7944.99
+"r": 7943.12
 },
 {
-"t": 7949.66,
+"t": 7947.79,
 "tipo": "frase",
 "q": "He estado en Tailandia dos veces.",
 "a": "I've been to Thailand twice.",
-"r": 7959.35
+"r": 7957.49
 },
 {
-"t": 7963.69,
+"t": 7961.82,
 "tipo": "frase",
 "q": "¿Has hecho la compra?",
 "a": "Have you done the shopping?",
-"r": 7972.5
+"r": 7970.64
 },
 {
-"t": 7976.3,
+"t": 7974.43,
 "tipo": "frase",
 "q": "Le he dado mi número de teléfono.",
 "a": "I've given her my phone number.",
-"r": 7985.79
+"r": 7983.92
 },
 {
-"t": 7990.12,
+"t": 7988.25,
 "tipo": "frase",
 "q": "Nunca me he tumbado en una hamaca.",
 "a": "I've never lain in a hammock.",
-"r": 7999.78
+"r": 7997.92
 },
 {
-"t": 8004.01,
+"t": 8002.14,
 "tipo": "frase",
 "q": "¿Has visto mis gafas?",
 "a": "Have you seen my glasses?",
-"r": 8013.14
+"r": 8011.27
 },
 {
-"t": 8017.28,
+"t": 8015.41,
 "tipo": "frase",
 "q": "Los mosquitos me han picado por todas partes.",
 "a": "Mosquitoes have bitten me all over.",
-"r": 8027.63
+"r": 8025.76
 },
 {
-"t": 8032.46,
+"t": 8030.59,
 "tipo": "frase",
 "q": "Se ha caído un árbol.",
 "a": "A tree has fallen.",
-"r": 8041.58
+"r": 8039.71
 },
 {
-"t": 8045.52,
+"t": 8043.65,
 "tipo": "frase",
 "q": "¿Me has perdonado?",
 "a": "Have you forgiven me?",
-"r": 8054.28
+"r": 8052.41
 },
 {
-"t": 8058.05,
+"t": 8056.19,
 "tipo": "frase",
 "q": "Se ha ido a trabajar.",
 "a": "She has gone to work.",
-"r": 8067.0
+"r": 8065.13
 },
 {
-"t": 8071.0,
+"t": 8069.13,
 "tipo": "frase",
 "q": "¿Dónde has escondido el chocolate?",
 "a": "Where have you hidden the chocolate?",
-"r": 8080.52
+"r": 8078.65
 },
 {
-"t": 8084.73,
+"t": 8082.86,
 "tipo": "frase",
 "q": "¿Has comido ya?",
 "a": "Have you eaten yet?",
-"r": 8093.39
+"r": 8091.52
 },
 {
-"t": 8097.18,
+"t": 8095.32,
 "tipo": "aviso",
 "tit": "Ronda rápida: ¿qué verbo es?"
 },
 {
-"t": 8102.19,
+"t": 8100.32,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «was / were»?",
 "a": "be · ser / estar",
-"r": 8108.22
+"r": 8106.35
 },
 {
-"t": 8111.48,
+"t": 8109.62,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «forgave»?",
 "a": "forgive · perdonar",
-"r": 8117.12
+"r": 8115.25
 },
 {
-"t": 8120.05,
+"t": 8118.19,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «fell»?",
 "a": "fall · caer",
-"r": 8125.4
+"r": 8123.54
 },
 {
-"t": 8128.02,
+"t": 8126.16,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «lay»?",
 "a": "lie · tumbarse / yacer",
-"r": 8133.44
+"r": 8131.58
 },
 {
-"t": 8136.97,
+"t": 8135.1,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «bit»?",
 "a": "bite · morder",
-"r": 8142.28
+"r": 8140.41
 },
 {
-"t": 8145.01,
+"t": 8143.14,
 "tipo": "pregunta",
 "q": "¿Qué verbo es «ate»?",
 "a": "eat · comer",
-"r": 8150.4
+"r": 8148.53
 },
 {
-"t": 8153.07,
+"t": 8151.2,
 "tipo": "aviso",
 "tit": "Repaso de sesiones anteriores"
 },
 {
-"t": 8155.79,
+"t": 8153.93,
 "tipo": "pregunta",
 "q": "Las tres formas de «prestar»",
 "a": "lend · lent · lent",
-"r": 8162.64
+"r": 8160.78
 },
 {
-"t": 8167.26,
+"t": 8165.4,
 "tipo": "frase",
 "q": "Escribí un correo a mi jefe.",
 "a": "I wrote an email to my boss.",
-"r": 8176.21
+"r": 8174.34
 },
 {
-"t": 8180.77,
+"t": 8178.9,
 "tipo": "pregunta",
 "q": "Participio de «perder»",
 "a": "lost",
-"r": 8185.96
+"r": 8184.09
 },
 {
-"t": 8188.12,
+"t": 8186.26,
 "tipo": "frase",
 "q": "¿Has cerrado las ventanas?",
 "a": "Have you shut the windows?",
-"r": 8197.3
+"r": 8195.44
 },
 {
-"t": 8201.37,
+"t": 8199.5,
 "tipo": "pregunta",
 "q": "Las tres formas de «soplar»",
 "a": "blow · blew · blown",
-"r": 8208.26
+"r": 8206.39
 },
 {
-"t": 8212.92,
+"t": 8211.05,
 "tipo": "frase",
 "q": "Las entradas costaron cincuenta euros el año pasado.",
 "a": "The tickets cost fifty euros last year.",
-"r": 8223.11
+"r": 8221.24
 },
 {
-"t": 8228.28,
+"t": 8226.41,
 "tipo": "pregunta",
 "q": "Participio de «cantar»",
 "a": "sung",
-"r": 8233.5
+"r": 8231.64
 },
 {
-"t": 8235.62,
+"t": 8233.75,
 "tipo": "frase",
 "q": "Me he gastado todo el dinero.",
 "a": "I've spent all my money.",
-"r": 8245.03
+"r": 8243.16
 },
 {
-"t": 8249.1,
+"t": 8247.23,
 "tipo": "aviso",
 "tit": "Una historia"
 },
 {
-"t": 8254.58,
+"t": 8252.71,
 "tipo": "historia",
 "q": "Last year I went to Thailand.",
 "a": "El año pasado fui a Tailandia."
 },
 {
-"t": 8260.94,
+"t": 8259.07,
 "tipo": "historia",
 "q": "I saw beautiful temples and ate amazing food.",
 "a": "Vi templos preciosos y comí cosas increíbles."
 },
 {
-"t": 8269.35,
+"t": 8267.48,
 "tipo": "historia",
 "q": "One day a monkey bit my bag, took my banana and hid behind a tree.",
 "a": "Un día un mono me mordió la bolsa, me quitó el plátano y se escondió detrás de un árbol."
 },
 {
-"t": 8281.11,
+"t": 8279.24,
 "tipo": "historia",
 "q": "I lay on the beach every afternoon, and the sun was very hot.",
 "a": "Me tumbaba en la playa todas las tardes, y el sol calentaba mucho."
 },
 {
-"t": 8291.15,
+"t": 8289.28,
 "tipo": "historia",
 "q": "I've been to many places, but that was the best trip.",
 "a": "He estado en muchos sitios, pero ese fue el mejor viaje."
 },
 {
-"t": 8300.23,
+"t": 8298.36,
 "tipo": "historia_entera",
 "lineas": [
 "Last year I went to Thailand.",
@@ -5278,7 +5278,7 @@
 ]
 },
 {
-"t": 8323.56,
+"t": 8321.7,
 "tipo": "titulo",
 "tit": "¡Hecho!",
 "sub": "Cien verbos irregulares"
