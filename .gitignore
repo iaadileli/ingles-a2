@@ -1,0 +1,4 @@
+verbos/escuchar/tools/cache/
+verbos/escuchar/tools/gen.log
+verbos/escuchar/prueba-*.mp3
+__pycache__/

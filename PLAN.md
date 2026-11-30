@@ -31,6 +31,7 @@ PLAN.md           este fichero
 | # | Carpeta   | Tema                              | Estado | Fecha       |
 |---|-----------|-----------------------------------|--------|-------------|
 | 1 | `verbos/` | Verbos irregulares y regulares    | ✅     | jun-2026    |
+| 1b | `verbos/escuchar/` | 🎧 «Verbos para pasear»: curso de audio de los 100 irregulares (9 sesiones por familias, recuerdo activo con tono + pausa, repaso espaciado, frases, historia por sesión; un MP3 con capítulos y tarjetas sincronizadas). Contenido en `tools/contenido.py`, se regenera con `python3 tools/generar.py` (edge-tts Elvira/Ryan/Sonia + ffmpeg; caché en `tools/cache/`, ignorada) | ✅ 3 revisiones | 30-nov-2026 |
 | 2 | `preguntas/` | Ordena la pregunta (orden de palabras) | ✅ fases 1 y 2, 300 preguntas | 22-sep-2026 |
 | 3 | `modales/` | Verbos modales: chuleta + «elige el modal» (61) + «encuentra el error» (30) | ✅ | 28-sep-2026 |
 | 4 | `presente-simple/` | Presente simple: chuleta + «elige la forma» (40) + «encuentra el error» (25) | ✅ | 26-oct-2026 |

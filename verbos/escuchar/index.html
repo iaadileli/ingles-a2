@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#f4ece0">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../icon-192.png">
+<title>Verbos para pasear · Inglés A2</title>
+<style>
+  :root{--crema:#f6efe3;--crema2:#efe5d4;--tinta:#2c2a26;--tinta-suave:#6b655b;--acento:#c25b3a;
+        --acento-soft:#e7d9c6;--verde:#3f8f5f;--verde-bg:#e4f0e6;--borde:#ddd0bc;--sombra:0 10px 30px rgba(70,55,35,.12)}
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+       background:linear-gradient(160deg,var(--crema),var(--crema2));color:var(--tinta);min-height:100vh;
+       display:flex;flex-direction:column;align-items:center;
+       padding:max(16px,env(safe-area-inset-top)) 16px calc(24px + env(safe-area-inset-bottom))}
+  main{width:100%;max-width:560px}
+  .volver{display:block;font-family:system-ui,sans-serif;font-size:.85rem;color:var(--tinta-suave);text-decoration:none;margin:8px 0 6px}
+  h1{font-size:1.5rem;margin:0 0 4px;text-align:center}
+  .sub{text-align:center;color:var(--tinta-suave);font-size:.95rem;margin:0 0 16px}
+  .card{background:#fffaf2;border:1px solid var(--borde);border-radius:18px;box-shadow:var(--sombra);
+        padding:22px 20px;min-height:220px;display:flex;flex-direction:column;justify-content:center;text-align:center}
+  .etq{font-family:system-ui,sans-serif;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--acento);margin-bottom:10px}
+  .q{font-size:1.25rem;line-height:1.35}
+  .a{font-size:1.5rem;margin-top:14px;color:var(--verde);font-weight:600;min-height:1.6em;transition:opacity .25s}
+  .a.oculta{opacity:0}
+  .formas{font-size:1.7rem;font-weight:600;margin:6px 0 10px}
+  .ej{font-style:italic}
+  .ejes,.nota{color:var(--tinta-suave);font-size:.95rem;margin-top:6px}
+  .nota{background:var(--acento-soft);border-radius:10px;padding:8px 10px;margin-top:12px;font-style:normal}
+  .txt{font-size:1.05rem;line-height:1.5;text-align:left}
+  .historia p{margin:4px 0;text-align:left}
+  .tono{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--acento);margin-left:6px;vertical-align:middle;animation:lat 1s infinite}
+  @keyframes lat{50%{opacity:.25}}
+  .controles{display:flex;align-items:center;justify-content:center;gap:14px;margin:18px 0 8px}
+  button{font-family:system-ui,sans-serif;border:1px solid var(--borde);background:#fffaf2;color:var(--tinta);
+         border-radius:999px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .peq{width:58px;height:58px;font-size:.8rem;line-height:1.1}
+  .play{width:84px;height:84px;font-size:2rem;background:var(--acento);color:#fff;border:none;box-shadow:var(--sombra)}
+  .barra{position:relative;height:28px;margin:4px 2px 0;cursor:pointer;touch-action:none}
+  .barra .fondo{position:absolute;left:0;right:0;top:12px;height:5px;border-radius:3px;background:var(--acento-soft)}
+  .barra .hecho{position:absolute;left:0;top:12px;height:5px;border-radius:3px;background:var(--acento)}
+  .barra .marca{position:absolute;top:8px;width:2px;height:13px;background:var(--tinta-suave);opacity:.45}
+  .tiempos{display:flex;justify-content:space-between;font-family:system-ui,sans-serif;font-size:.8rem;color:var(--tinta-suave)}
+  h2{font-size:1.05rem;margin:22px 0 8px}
+  .caps{list-style:none;padding:0;margin:0}
+  .caps li{display:flex;justify-content:space-between;gap:10px;padding:11px 12px;border:1px solid var(--borde);border-radius:12px;
+           margin-bottom:6px;background:#fffaf2;cursor:pointer}
+  .caps li.actual{border-color:var(--acento);background:#fff3ea}
+  .caps li.hecha .n::after{content:" ✓";color:var(--verde)}
+  .caps .m{font-family:system-ui,sans-serif;font-size:.8rem;color:var(--tinta-suave);white-space:nowrap}
+  .ayuda{font-size:.92rem;color:var(--tinta-suave);line-height:1.45}
+  .ayuda a{color:var(--acento)}
+</style>
+</head>
+<body>
+<main>
+  <a class="volver" href="../">← Verbos</a>
+  <h1>Verbos para pasear 🎧</h1>
+  <p class="sub">Los 100 irregulares, de oído · <span id="durTotal">…</span></p>
+
+  <div class="card" id="card"><div class="etq">Cargando…</div></div>
+
+  <div class="barra" id="barra"><div class="fondo"></div><div class="hecho" id="hecho"></div></div>
+  <div class="tiempos"><span id="tAct">0:00</span><span id="tCap"></span><span id="tTot">0:00</span></div>
+
+  <div class="controles">
+    <button class="peq" id="atras" aria-label="Atrás 10 segundos">↺<br>10 s</button>
+    <button class="play" id="play" aria-label="Reproducir">▶</button>
+    <button class="peq" id="adelante" aria-label="Adelante 10 segundos">↻<br>10 s</button>
+  </div>
+
+  <h2>Sesiones</h2>
+  <ul class="caps" id="caps"></ul>
+
+  <h2>Cómo funciona</h2>
+  <p class="ayuda">Es un entrenamiento, no una lista: te pregunta en español, suena un <b>tono</b> y tienes unos segundos
+  para decirlo en voz alta antes de oír la respuesta. Cada verbo vuelve a salir varias veces, cada vez más separado
+  (pasado, participio, una frase, el <i>present perfect</i>…), y cada sesión repasa las anteriores y termina con una historia.
+  Recuerda por dónde ibas aunque cierres la página. Se puede usar con la pantalla bloqueada: los botones del auricular
+  y de la pantalla de bloqueo saltan de sesión (⏮ ⏭) o 10 segundos.<br>
+  Para escucharlo sin datos: <a href="curso.mp3" download>descargar el MP3</a>.</p>
+</main>
+
+<audio id="au" src="curso.mp3" preload="metadata"></audio>
+<script>
+const $ = id => document.getElementById(id);
+const au = $("au");
+const CLAVE = "verbos_audio_pos", HECHAS = "verbos_audio_hechas";
+let G = null, idxCard = -1, revelada = null, hechas = new Set();
+try { hechas = new Set(JSON.parse(localStorage.getItem(HECHAS) || "[]")); } catch (e) {}
+
+const mmss = s => { s = Math.max(0, Math.floor(s)); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = String(s % 60).padStart(2, "0");
+  return h ? `${h}:${String(m).padStart(2, "0")}:${x}` : `${m}:${x}`; };
+const esc = t => String(t ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const buscar = (arr, t) => { let lo = 0, hi = arr.length - 1, r = -1; while (lo <= hi) { const m = (lo + hi) >> 1; if (arr[m].t <= t + 0.05) { r = m; lo = m + 1; } else hi = m - 1; } return r; };
+const capEn = t => Math.max(0, buscar(G.capitulos, t));
+
+function pintarCard(c, t) {
+  const el = $("card");
+  if (!c) { el.dataset.k = ""; el.innerHTML = `<div class="etq">Pulsa ▶ para empezar</div><div class="q">Ponte los cascos y sal a andar.</div>`; return; }
+  const visible = c.r == null || t >= c.r - 0.05;
+  const clave = idxCard + ":" + visible;
+  if (el.dataset.k === clave) return;
+  el.dataset.k = clave;
+  let h = "";
+  if (c.tipo === "titulo") h = `<div class="etq">${esc(c.tit)}</div><div class="formas">${esc(c.sub)}</div>`;
+  else if (c.tipo === "truco") h = `<div class="etq">El truco · ${esc(c.tit)}</div><div class="txt">${esc(c.txt)}</div>`;
+  else if (c.tipo === "aviso") h = `<div class="etq">Ahora</div><div class="formas">${esc(c.tit)}</div>`;
+  else if (c.tipo === "nuevo") h = `<div class="etq">Verbo nuevo · ${esc(c.es)}</div><div class="formas">${esc(c.en)}</div>
+      <div class="ej">${esc(c.ej)}</div><div class="ejes">${esc(c.ejes)}</div>${c.nota ? `<div class="nota">${esc(c.nota)}</div>` : ""}`;
+  else if (c.tipo === "pregunta" || c.tipo === "frase") h = `<div class="etq">${c.tipo === "frase" ? "Dilo en inglés" : "Tu turno"}${visible ? "" : '<span class="tono"></span>'}</div>
+      <div class="q">${esc(c.q)}</div><div class="a ${visible ? "" : "oculta"}">${esc(c.a)}</div>`;
+  else if (c.tipo === "historia") h = `<div class="etq">Historia</div><div class="q">${esc(c.q)}</div><div class="ejes">${esc(c.a)}</div>`;
+  else if (c.tipo === "historia_entera") h = `<div class="etq">Historia entera</div><div class="historia">${c.lineas.map(l => `<p>${esc(l)}</p>`).join("")}</div>`;
+  el.innerHTML = h;
+}
+
+function pintarCaps(ci) {
+  [...$("caps").children].forEach((li, i) => { li.classList.toggle("actual", i === ci); li.classList.toggle("hecha", hechas.has(i)); });
+}
+
+let ultimoCap = -1, ultimoGuardado = 0;
+function tick() {
+  if (!G) return;
+  const t = au.currentTime;
+  const i = buscar(G.tarjetas, t);
+  if (i !== idxCard) { idxCard = i; $("card").dataset.k = ""; }
+  pintarCard(G.tarjetas[i], t);
+  const d = au.duration || G.duracion;
+  $("hecho").style.width = (100 * t / d) + "%";
+  $("tAct").textContent = mmss(t);
+  const ci = capEn(t);
+  if (ci !== ultimoCap) {
+    if (ultimoCap >= 0 && ci === ultimoCap + 1 && !au.paused) { hechas.add(ultimoCap); localStorage.setItem(HECHAS, JSON.stringify([...hechas])); }
+    ultimoCap = ci; pintarCaps(ci);
+    $("tCap").textContent = G.capitulos[ci].titulo;
+    if ("mediaSession" in navigator) navigator.mediaSession.metadata = new MediaMetadata({
+      title: G.capitulos[ci].titulo, artist: "Verbos para pasear", album: "Inglés A2",
+      artwork: [{ src: "../../icon-512.png", sizes: "512x512", type: "image/png" }] });
+  }
+  if (Math.abs(t - ultimoGuardado) > 3) { ultimoGuardado = t; localStorage.setItem(CLAVE, String(t)); }
+}
+
+function ir(t) { ultimoCap = -1; au.currentTime = Math.max(0, Math.min(t, (au.duration || G.duracion) - 0.5)); tick(); }
+function saltarCap(d) {
+  const ci = capEn(au.currentTime);
+  // «anterior» dentro de los primeros 3 s del capítulo va al anterior; si no, al principio del actual
+  const destino = d < 0 ? (au.currentTime - G.capitulos[ci].t < 3 ? ci - 1 : ci) : ci + 1;
+  if (destino >= 0 && destino < G.capitulos.length) ir(G.capitulos[destino].t);
+}
+
+$("play").onclick = () => au.paused ? au.play() : au.pause();
+$("atras").onclick = () => ir(au.currentTime - 10);
+$("adelante").onclick = () => ir(au.currentTime + 10);
+au.addEventListener("play", () => { $("play").textContent = "❚❚"; $("play").setAttribute("aria-label", "Pausa"); });
+au.addEventListener("pause", () => { $("play").textContent = "▶"; $("play").setAttribute("aria-label", "Reproducir"); localStorage.setItem(CLAVE, String(au.currentTime)); });
+au.addEventListener("timeupdate", tick);
+au.addEventListener("seeked", tick);
+au.addEventListener("ended", () => { localStorage.setItem(CLAVE, "0"); hechas.add(G.capitulos.length - 1); localStorage.setItem(HECHAS, JSON.stringify([...hechas])); pintarCaps(-1); });
+setInterval(() => { if (!au.paused) tick(); }, 250);   // la tarjeta va más fina que timeupdate
+
+const barra = $("barra");
+const posBarra = e => { const r = barra.getBoundingClientRect(); return Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)) * (au.duration || G.duracion); };
+barra.addEventListener("pointerdown", e => { barra.setPointerCapture(e.pointerId); ir(posBarra(e)); });
+barra.addEventListener("pointermove", e => { if (e.buttons) ir(posBarra(e)); });
+
+if ("mediaSession" in navigator) {
+  const ms = navigator.mediaSession;
+  ms.setActionHandler("play", () => au.play());
+  ms.setActionHandler("pause", () => au.pause());
+  ms.setActionHandler("seekbackward", () => ir(au.currentTime - 10));
+  ms.setActionHandler("seekforward", () => ir(au.currentTime + 10));
+  ms.setActionHandler("previoustrack", () => saltarCap(-1));
+  ms.setActionHandler("nexttrack", () => saltarCap(1));
+  try { ms.setActionHandler("seekto", d => ir(d.seekTime)); } catch (e) {}
+}
+
+fetch("guion.json").then(r => r.json()).then(g => {
+  G = g;
+  $("durTotal").textContent = `${Math.round(g.duracion / 60)} minutos`;
+  $("tTot").textContent = mmss(g.duracion);
+  g.capitulos.forEach((c, i) => {
+    const fin = i + 1 < g.capitulos.length ? g.capitulos[i + 1].t : g.duracion;
+    const li = document.createElement("li");
+    li.innerHTML = `<span class="n">${esc(c.titulo)}</span><span class="m">${mmss(c.t)} · ${Math.max(1, Math.round((fin - c.t) / 60))} min</span>`;
+    li.onclick = () => { ir(c.t); au.play(); };
+    $("caps").appendChild(li);
+    const m = document.createElement("div"); m.className = "marca"; m.style.left = (100 * c.t / g.duracion) + "%"; barra.appendChild(m);
+  });
+  const pos = parseFloat(localStorage.getItem(CLAVE) || "0");
+  if (pos > 0) {
+    const set = () => { au.currentTime = pos; tick(); };
+    au.readyState >= 1 ? set() : au.addEventListener("loadedmetadata", set, { once: true });
+  }
+  if (!(pos > 0)) pintarCard(null);
+});
+</script>
+</body>
+</html>
